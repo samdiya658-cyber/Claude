@@ -4,3 +4,11 @@
 003_unbox_look-inside-box.mov,IMG_0434.MOV,"Close view into the open box: panels, printed drawer front and the paper guide",unbox,yes,0,3.3,3.41,99.95,,
 004_unbox_lay-out-parts.mov,IMG_0438.MOV,"Parts laid on the floor; rods, small fittings and the guide are placed one by one",unbox,yes,1,17.5,18.61,99.97,,Long pauses between actions are cut out
 005_unbox_all-parts-unwrapped.mov,IMG_0442.MOV,"All parts unwrapped and laid out, slow camera move, blue astronaut panels visible",unbox,yes,0,5.2,5.3,99.97,,
+006_build_four-wheels.mov,IMG_0445.MOV,"The 4 wheel brackets in a row, close-up",build,yes,0,2.0,4.43,100,,
+007_build_wheels-right-side.mov,IMG_0447.MOV,Two wheels pushed up into the right corners of the bottom frame,build,yes,0.3,6.6,7.22,100,,
+008_build_wheels-left-side.mov,IMG_0451.MOV,"Two wheels pushed into the left corners, whole frame visible",build,yes,0,6.3,6.68,100,,"Talking 1.9-4.7 s and 5.4-6.4 s, muted"
+009_build_wheels-done.mov,IMG_0452.MOV,Bottom frame standing on all 4 wheels,build,yes,0,2.0,2.13,100,,
+010_build_panels-ready.mov,IMG_0453.MOV,2 side panels and 1 back panel laid around the frame,build,yes,0,2.2,4.66,100,,
+011_build_left-panel-lifted.mov,IMG_0455.MOV,Left side panel lifted over its corner holes,build,yes,0,1.94,1.95,100,,
+012_build_left-panel-in.mov,IMG_0457.MOV,"Left side panel pushed into the holes, small gap still open",build,yes,0,2.16,2.19,100,,
+013_build_left-panel-pressed.mov,IMG_0458.MOV,Left side panel pressed down until the gap closes,build,yes,0.4,4.4,4.79,100,,
