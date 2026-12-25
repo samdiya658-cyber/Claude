@@ -11,17 +11,17 @@ Hindi subtitles are available: tap CC on the video.
 
 Chapters
 0:00 Unboxing
-0:29 Parts in the box
-0:55 Wheels and base
-1:14 Side and back panels
-1:37 Second frame
-1:52 Drawer layers and middle panel
-2:31 Upper section
-3:14 Top cover and door stop
-3:31 Hanging rod and door handles
-3:56 Drawer fronts
-4:22 Fitting the drawers
-4:35 Fitting the doors
+0:16 Parts in the box
+0:27 Wheels and base
+0:39 Side and back panels
+0:56 Second frame
+1:05 Drawer layers and middle panel
+1:33 Upper section
+2:08 Top cover and door stop
+2:23 Hanging rod and door handles
+2:41 Drawer fronts
+2:59 Fitting the drawers
+3:10 Fitting the doors
 
 Tips
 - Lay out all the parts and count them before you start.
@@ -33,6 +33,6 @@ Shop: https://samdiya.com
 #WardrobeAssembly #KidsWardrobe #SAMDIYA
 
 ## Upload settings
-- Video: wardrobe-full (the 4K file when it is ready)
+- Video: wardrobe-final (the 4K file when it is ready)
 - Thumbnail: thumbnail.jpg
 - Subtitles: add the .hi.srt file as Hindi

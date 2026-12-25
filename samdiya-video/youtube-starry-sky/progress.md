@@ -15,3 +15,5 @@
 - All used clips are viewed and logged in `clip-log.csv`. Guide text is in `guide-steps.md`. The box confirms 2 doors, 3 drawers.
 - Next: the user's changes, then the 4K file. Second hanging rod was never filmed.
 - Final: one film, 4K, logo ending only once, finished wardrobe shown first. Keep captions off the part being fitted.
+
+- Final recut: `edits/final.json` (rendered to `out/wardrobe-final-hd.mp4`). 16 weak or repeated shots out, slide at every new instruction (`slides.py`, `slide_frames`), plain cuts inside one action. `edits/joined.json` keeps the long version.
