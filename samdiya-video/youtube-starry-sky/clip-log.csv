@@ -41,3 +41,11 @@
 040_build_sixth-layer-left-panel.mov,IMG_0511.MOV,Left side panel of the sixth layer fitted,build,yes,0.2,2.4,2.43,100,,
 041_build_sixth-layer-right-panel.mov,IMG_0512.MOV,"Right side panel of the sixth layer fitted, clear click at 3.25 s",build,yes,0,3.8,3.89,100,,
 042_build_sixth-layer-back-panel.mov,IMG_0513.MOV,Back panel of the sixth layer slid down into place,build,yes,0,1.9,3.28,100,,
+043_build_top-cover-both-sides.mov,IMG_0514.MOV,"Top cover shown: ribbed side, smooth side, ribbed side again",build,yes,0.2,3.6,3.72,100,,
+044_together_top-cover-on.mov,IMG_0515.MOV,"Top cover placed and pressed down, clear click at 2.0 s",together,yes,0.6,2.85,2.92,100,,Doors are not in yet; the guide puts the doors in before the cover
+045_build_door-stop-shown.mov,IMG_0517.MOV,Door stop shown in the hand,build,yes,0.35,2.2,2.32,100,,"Cropped in, small part"
+046_build_door-stop-in-slot.mov,IMG_0520.MOV,Door stop placed in the front slot under the top cover,build,yes,0.2,1.9,2.65,100,,
+047_build_door-stop-click.mov,IMG_0521.MOV,"Door stop pressed, clear click at 0.25 s, then shown in place",build,yes,0,2.1,2.18,100,,
+048_together_hanging-rod-in.mov,IMG_0522.MOV,Upper hanging rod already in its holders,together,yes,0.2,3.8,4.1,100,,Fitting of the rod is not shown
+049_build_door-handles-shown.mov,IMG_0523.MOV,"Both doors on the floor, 2 handles shown and put down",build,yes,0,2.4,2.46,100,,
+050_build_handle-screwed-on.mov,IMG_0524.MOV,"White door: screw put in from inside, handle turned on from outside",build,yes,2.3,12.7,13.71,100,,Turning the door over is cut out
