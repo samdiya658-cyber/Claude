@@ -189,5 +189,10 @@
    "Press it on top, open side facing the front",
    "इसे ऊपर दबाकर लगाएं, खुली तरफ सामने रखें"
   ]
- ]
+ ],
+ "exposure": {
+  "j8": 330,
+  "j9": 330,
+  "ja": 330
+ }
 }
