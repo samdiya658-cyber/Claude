@@ -43,7 +43,7 @@ def sharpness(img):
     g = np.asarray(img.convert("L"), float)
     return float((4 * g[1:-1, 1:-1] - g[:-2, 1:-1] - g[2:, 1:-1] - g[1:-1, :-2] - g[1:-1, 2:]).var())
 
-def scan(p, cid, out):
+def scan(p, cid, out, shape):
     m = probe(p); n = 9
     shots = [(t, grab(p, t)) for t in [m["seconds"] * (i + .5) / n for i in range(n)]]
     shots = [s for s in shots if s[1]]
@@ -53,7 +53,7 @@ def scan(p, cid, out):
     warn = []
     if m["brightness"] < 60: warn.append("dark")
     if m["brightness"] > 215: warn.append("overexposed")
-    if m["width"] > m["height"]: warn.append("horizontal")
+    if (m["width"] > m["height"]) != (shape == "16:9"): warn.append("wrong orientation")
     if min(m["width"], m["height"]) < 720: warn.append("low resolution")
     if m["seconds"] < 1: warn.append("very short")
     m["warnings"] = warn
@@ -67,6 +67,7 @@ def scan(p, cid, out):
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument("folder", type=Path); a.add_argument("--out", type=Path, required=True)
+    a.add_argument("--shape", choices=["9:16", "16:9"], default="9:16", help="shape of the finished video")
     o = a.parse_args()
     if not o.folder.is_dir(): sys.exit(f"Not a folder: {o.folder}")
     (o.out / "sheets").mkdir(parents=True, exist_ok=True)
@@ -83,7 +84,7 @@ def main():
         else: num += 1; cid = f"C{num:03d}"
         c = {"id": cid, "file": rel, "bytes": size, **BLANK}; clips.append(c); jobs.append((p, c))
     def run(j):
-        try: j[1].update(scan(j[0], j[1]["id"], o.out))
+        try: j[1].update(scan(j[0], j[1]["id"], o.out, o.shape))
         except Exception as e: j[1]["error"] = str(e)
     with ThreadPoolExecutor(max(1, min(4, os.cpu_count() or 1))) as ex: list(ex.map(run, jobs))
     ok = [c["sharpness"] for c in clips if "sharpness" in c]
