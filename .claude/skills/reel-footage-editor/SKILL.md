@@ -29,7 +29,8 @@ Real footage only. Never invent shots, and never use a reference creator's clips
 ## YouTube assembly video (16:9)
 
 - 1920x1080, or 3840x2160 when the footage is 4K. Keep the source shape and frame rate; never crop landscape footage to vertical.
-- Order: finished product and title (0-8 s), what is in the box, numbered assembly steps, finished product in use, care and safety, logo and samdiya.com.
+- No product name or title text on screen (owner's choice); open straight on the finished product. Step captions stay.
+- Order: finished product (0-8 s), what is in the box, numbered assembly steps, finished product in use, care and safety, logo and samdiya.com.
 - Usually 2 to 4 minutes. Every step stays on screen long enough to follow it. Speed up only repeated actions and waiting.
 - Captions are the instructions: one numbered step at a time, one action, at most about 10 words, lower third, never over the hands or the part being fitted. Hold each for at least 3 s.
 - Write a step only from what the footage or the guide in the box shows. Ask when a step is unclear; a wrong instruction is worse than none.
