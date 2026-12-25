@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAMDIYA reel method</title>
+<meta name="claude:search" content="A filming guide for real unboxing and assembly Reels of SAMDIYA storage products. Pick a product, tick off each phone clip as it is filmed, and read the Hindi voiceover. White and wood-brown page with a product photo and a 35-second timeline. Also a shot list or shooting script.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Playfair+Display:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171513);--ink:light-dark(#1e1e1e,#f3efeb);--soft:light-dark(#5d554e,#b9aea4);--line:light-dark(#ddd5cd,#3d3731);--wood:light-dark(#765a43,#59432f);--tick:light-dark(#765a43,#c9a685);--red:#c62828}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Hind,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+section>*,header>*{max-width:1140px;margin-inline:auto}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{margin:0;font-size:20px}
+p{margin:0 0 12px;max-width:66ch}
+header{background:var(--wood);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:6px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+button{font:600 16px Hind,system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#fff;color:#1e1e1e}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.line{display:flex;height:64px;border-radius:6px;overflow:hidden;margin-top:18px}
+.line div{border-right:2px solid var(--bg);background:var(--wood)}.line .key{background:var(--red)}
+.names{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 20px;margin-top:16px}
+.names b{display:block}.names span{color:var(--soft);font-size:15px}
+.part{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:8px 32px;border-top:1px solid var(--line);padding:20px 0}
+.part small{font-size:15px;color:var(--soft)}
+label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;min-height:44px;cursor:pointer}
+input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:var(--tick)}
+input:checked+span{color:var(--soft);text-decoration:line-through}
+.count{font-size:20px;font-weight:600}
+.vo{background:var(--wood);color:#fff}
+.vo ol{list-style:none;padding:0;margin-block:18px}.vo li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid #ffffff44;font-size:20px}
+.vo time{font-size:16px;padding-top:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px 48px}
+ul{padding-left:20px;margin:8px 0}li{margin:5px 0}
+@media(max-width:640px){.hero,.part{grid-template-columns:minmax(0,1fr)}.hero img{aspect-ratio:4/3}.vo li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style></head><body>
+<header><div class="hero"><div>
+<h1>From box to finished room in 35 seconds</h1>
+<p>One real person, one real home, one product. Film the clips below on a phone and send them in. The edit turns them into a fast Reel.</p>
+<p id="hook"></p>
+<div class="pick" id="pick" role="group" aria-label="Choose a product"></div>
+</div><img id="photo" alt=""></div></header>
+
+<section><div>
+<h2>Every Reel follows the same order</h2>
+<p>A new shot appears about once a second. The red parts, the opening and the reveal, matter most, so film those several times.</p>
+<div class="line" id="line" aria-hidden="true"></div><div class="names" id="names"></div>
+</div></section>
+
+<section><div>
+<h2>Clips to film</h2>
+<p>Keep each clip 3 to 10 seconds. Ticks are saved on this phone only.</p>
+<p class="count" id="count" aria-live="polite"></p>
+<div id="parts"></div>
+<button id="clear" type="button">Clear ticks for this product</button>
+</div></section>
+
+<section class="vo"><div>
+<h2>Hindi voiceover</h2>
+<p>Record it in a quiet room, in a normal talking voice. Say it only if it is true for the piece you filmed.</p>
+<ol id="vo"></ol><button id="copy" type="button">Copy voiceover</button>
+</div></section>
+
+<section><div class="two">
+<div><h3>Phone settings</h3><ul><li>Hold the phone upright, 1080p or 4K at 30 fps.</li><li>Clean the lens and film in daylight with the room lights on.</li><li>Use a tripod or rest the phone on a chair for wide shots.</li><li>Leave one second still at the start and end of each clip.</li><li>Add no filters, music or text. The edit does that.</li></ul></div>
+<div><h3>Person and room</h3><ul><li>Wear one plain, bright outfit for the whole shoot.</li><li>Clear the floor and hide other brands' boxes and logos.</li><li>Get permission from everyone on camera, and from a parent for any child.</li><li>Show the real assembly. Follow the guide in the box, even if its order differs from this list.</li></ul></div>
+<div><h3>Sound worth keeping</h3><ul><li>Tape being cut</li><li>Panels and connectors clicking in</li><li>Wheels rolling</li><li>Doors closing</li></ul><p>Stay quiet during these clips so the sound is clean.</p></div>
+</div></section>
+
+<script>{
+const P={
+wardrobe:{n:'3-bin wardrobe',img:'wardrobe',alt:'Cream plastic wardrobe with arched ribbed doors and three cabinets below, in a bedroom',
+ hook:'Start here. The store lists the box as 35 cm high and the finished wardrobe as 170 cm tall, so the size surprise is real.',
+ open:['Finished wardrobe, person walks up and opens the top doors','Person stands next to the closed box, showing how small it is'],
+ build:['Panels laid out neatly on the floor, from above','Hands join the first two panels, close-up','First cabinet stands up','Doors go on, close-up of the handles','Doors open and close once','Wheels pushed in, very close','Three cabinets side by side'],
+ stack:['Second cabinet placed on the first','Third cabinet placed on top','Top section with arched doors goes on','Person steps back and looks up at it'],
+ fill:['Shirts or dresses hung or placed in the top section','Folded clothes go into the middle cabinet','Bedsheets go into the bottom cabinet'],
+ vo:['इतने छोटे बॉक्स में पूरी वॉर्डरोब?','चलिए, खोलकर देखते हैं।','सारे पैनल अलग-अलग आते हैं, और इन्हें जोड़ने के लिए कोई टूल नहीं चाहिए।','एक के ऊपर एक कैबिनेट रखिए, और नीचे व्हील्स लगाइए।','और ये रही हमारी पूरी वॉर्डरोब!','कपड़े, चादरें, सब कुछ अब अपनी जगह पर।','ऑर्डर कीजिए samdiya.com से।']},
+shoe:{n:'6-door shoe rack',img:'shoe',alt:'White shoe rack with six doors in a bright entryway',
+ hook:'The story here is the messy shoe pile at the door. Film that before anything else is moved.',
+ open:['Messy pile of family shoes at the front door','Finished rack in the same spot, same camera angle'],
+ build:['Panels and connectors laid out, from above','Connector clicks onto a panel, very close','First cube takes shape','Shelf slides in','Door goes on, close-up','Door opens and closes once'],
+ stack:['Second row built on the first','Top row goes on','Second column joined','Person pushes the rack against the wall'],
+ fill:['Shoes go in one pair at a time, fast','Children\'s shoes on the lower shelf','All doors close, floor is clear'],
+ vo:['आपके घर के दरवाज़े पर भी जूतों का ऐसा ढेर रहता है?','इसका हल इस बॉक्स में है।','पैनल और कनेक्टर, बस क्लिक करके जोड़ते जाइए। कोई टूल नहीं चाहिए।','छह दरवाज़े और बारह लेयर।','अब देखिए वही जगह!','सारे जूते अंदर, और दरवाज़ा बंद।','ऑर्डर कीजिए samdiya.com से।']},
+kids:{n:'Kids wardrobe',img:'kids',alt:'Blue and white kids wardrobe with six doors and two open shelves in a child\'s room',
+ hook:'The story here is toys and clothes all over the room, then a child finding their own things.',
+ open:['Toys and clothes spread over the child\'s room','Finished wardrobe in the same spot, same camera angle'],
+ build:['Panels and connectors laid out, from above','Connector clicks onto a panel, very close','First cube takes shape','Blue side panels go on','Door goes on, close-up','Door opens and closes once'],
+ stack:['Second row built on the first','Third row goes on','Two open shelves finish the top','Person pushes it into the child\'s room'],
+ fill:['Small clothes go inside','Toys and books go on the open shelves','Child opens a door and takes something out'],
+ vo:['बच्चों का कमरा, और हर तरफ़ खिलौने और कपड़े!','आज इसे ठीक करते हैं।','पैनल जोड़िए, कनेक्टर क्लिक कीजिए। कोई टूल नहीं चाहिए।','छह दरवाज़े, और ऊपर दो खुले शेल्फ़।','देखिए, कमरा कितना बदल गया!','अब बच्चे अपना सामान खुद निकाल सकते हैं।','ऑर्डर कीजिए samdiya.com से।']},
+rack:{n:'Hanging cloth rack',img:'rack',alt:'Black metal clothes rack with side hooks, two lower shelves and wheels in a bedroom',
+ hook:'The quickest shoot of the four. The story is the chair covered in clothes that every home has.',
+ open:['Chair or bed buried in clothes','Full, tidy rack in the same spot, same camera angle'],
+ build:['Pipes and shelves laid out, from above','Two pipes join, very close','Lower shelves go in','Side hooks go on, close-up','Wheels pushed in, very close'],
+ stack:['Tall side pipes go up','Top hanging bar goes on','Person rolls the finished rack across the room'],
+ fill:['Clothes hung one by one, fast','Bag and cap go on the side hooks','Shoes or boxes go on the lower shelves'],
+ vo:['आपके घर में भी एक ऐसी कुर्सी है, जिस पर सिर्फ़ कपड़े रहते हैं?','चलिए, इसे खाली करते हैं।','पाइप जोड़िए, शेल्फ़ लगाइए। कोई टूल नहीं चाहिए।','नीचे व्हील्स हैं, तो जहाँ चाहें ले जाइए।','और ये तैयार है!','कपड़े, बैग और जूते, सब एक ही जगह।','ऑर्डर कीजिए samdiya.com से।']}};
+const box=['Box carried or slid in through the front door','Box put down in the middle of the room'],unbox=['Tape cut, very close','Box flaps open towards the camera','Parts lifted out one after another'],
+reveal=['Slow walk towards the finished product, wide','Slow move from bottom to top','Every door or shelf shown once'],end=['Person smiles beside it, then walks out of the shot','Finished room with nobody in it, held for 5 seconds'];
+const T=[['Opening',3,1,'Problem or result first'],['Box arrives',3,0,'Shows the real size'],['Open it',4,0,'Tape, flaps, parts'],['Build',11,0,'Hands and close-ups'],['Put together',4,0,'It grows on screen'],['Reveal',3,1,'Finished product'],['Fill it',5,0,'Real use'],['Ending',2,0,'Logo and samdiya.com']];
+const $=i=>document.getElementById(i);let cur='wardrobe',done={};
+try{done=JSON.parse(localStorage.getItem('reel-ticks'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('reel-ticks',JSON.stringify(done))}catch(e){}};
+let at=0;const R=T.map(t=>{const s=at;at+=t[1];return s+'–'+at+'s'});
+$('line').innerHTML=T.map(t=>`<div class="${t[2]?'key':''}" style="width:${t[1]/35*100}%"></div>`).join('');
+$('names').innerHTML=T.map((t,i)=>`<div><b>${t[0]}</b><span>${R[i]}. ${t[3]}</span></div>`).join('');
+const lists=p=>[p.open,box,unbox,p.build,p.stack,reveal,p.fill,end];
+const count=()=>{const n=lists(P[cur]).flat().length,d=Object.keys(done).filter(k=>k.startsWith(cur+'-')&&done[k]).length;$('count').textContent=`${d} of ${n} clips filmed`};
+const draw=()=>{const p=P[cur];$('photo').src='img/'+p.img+'.jpg';$('photo').alt=p.alt;$('hook').textContent=p.hook;
+$('pick').innerHTML=Object.keys(P).map(k=>`<button type="button" id="p-${k}" data-k="${k}" aria-pressed="${k===cur}">${P[k].n}</button>`).join('');
+$('parts').innerHTML=lists(p).map((l,i)=>`<div class="part"><div><h3>${T[i][0]}</h3><small>${R[i]} in the Reel</small></div><div>${l.map((s,j)=>{const id=`${cur}-${i}-${j}`;return`<label><input type="checkbox" id="${id}" ${done[id]?'checked':''}><span>${s}</span></label>`}).join('')}</div></div>`).join('');
+const vt=['0–3s','3–6s','6–16s','16–25s','25–28s','28–33s','33–35s'];
+$('vo').innerHTML=p.vo.map((v,i)=>`<li><time>${vt[i]}</time><span lang="hi">${v}</span></li>`).join('');count()};
+$('pick').addEventListener('click',e=>{const k=e.target.dataset.k;if(k){cur=k;draw();$('p-'+k).focus()}});
+$('parts').addEventListener('change',e=>{done[e.target.id]=e.target.checked;save();count()});
+$('clear').addEventListener('click',()=>{for(const k in done)if(k.startsWith(cur+'-'))delete done[k];save();draw()});
+$('copy').addEventListener('click',async()=>{let m='Copied';try{await navigator.clipboard.writeText(P[cur].vo.join('\n'))}catch(e){m='Select the text to copy it'}$('copy').textContent=m;setTimeout(()=>$('copy').textContent='Copy voiceover',2000)});
+draw()}</script></body></html>
