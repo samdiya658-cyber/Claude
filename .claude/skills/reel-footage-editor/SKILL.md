@@ -42,3 +42,12 @@ Real footage only. Never invent shots, and never use a reference creator's clips
 - Sharpness is compared only within one shoot, so treat "maybe blurry" as a prompt to look.
 - Frames do not reveal speech. Ask for the voiceover text when no transcription tool works.
 - A file that cannot be read is listed in the log, not silently dropped.
+
+## Work on your own and save tokens (owner's choice)
+
+- Name and order the clips yourself without asking. The new names go on the ordered copies; the originals keep theirs.
+- Do not stop between steps. Work through to the first cut, and ask only when the footage cannot be opened, something must be installed, or a file would be lost.
+- Save progress after every step in `WORK/progress.md` (done, next, open questions). A new or restarted session reads it first and continues from there; it never scans or views the same clip twice.
+- Tile several contact sheets into one image before viewing them. Extract extra frames only where a clip is unclear.
+- Test at low resolution on short sections. Render the full video once those are right.
+- Keep messages short: no long updates between steps.
