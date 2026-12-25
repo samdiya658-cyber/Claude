@@ -26,3 +26,10 @@
 025_build_third-layer-parts.mov,IMG_0487.MOV,"Two finished layers, camera pulls back to show the panels for the third",build,yes,0.4,4.4,4.53,100,,
 026_build_third-layer-back-panel.mov,IMG_0488.MOV,"Third layer: side panels already in, back panel pushed down",build,yes,0,1.7,3.2,100,,
 027_build_middle-panel-both-sides.mov,IMG_0492.MOV,"Middle panel shown: smooth side, then turned to the ribbed side",build,yes,0,3.4,3.69,100,,"Talking from 2.7 s, muted"
+028_together_middle-panel-on.mov,IMG_0493.MOV,"Middle panel lowered on top of the third layer, smooth side up",together,yes,0,1.7,2.8,100,,
+029_together_middle-panel-right-corner.mov,IMG_0495.MOV,"Right corners of the middle panel pressed, clear click, round door hole visible at the front",together,yes,0,2.9,2.92,100,,
+030_together_middle-panel-left-corner.mov,IMG_0496.MOV,"Left corners pressed, clear click, round door hole visible at the front",together,yes,0.4,3.1,3.1,100,,
+031_build_upper-layer-parts.mov,IMG_0500.MOV,Three finished layers with 2 side panels and 1 back panel in front,build,yes,0.3,4.5,4.81,100,,
+032_build_upper-back-panel.mov,IMG_0501.MOV,"Fourth layer: side panels already in, back panel pushed down",build,yes,0,1.7,3.15,100,,
+033_build_u-frame-shown.mov,IMG_0502.MOV,U-shaped frame carried in and shown,build,yes,0,1.75,2.05,100,,"Talking from 1.8 s, not used"
+034_together_u-frame-on.mov,IMG_0503.MOV,"U-shaped frame pressed on top, open side to the front",together,yes,0,1.7,2.32,100,,
