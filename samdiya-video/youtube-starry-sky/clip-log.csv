@@ -12,3 +12,11 @@
 011_build_left-panel-lifted.mov,IMG_0455.MOV,Left side panel lifted over its corner holes,build,yes,0,1.94,1.95,100,,
 012_build_left-panel-in.mov,IMG_0457.MOV,"Left side panel pushed into the holes, small gap still open",build,yes,0,2.16,2.19,100,,
 013_build_left-panel-pressed.mov,IMG_0458.MOV,Left side panel pressed down until the gap closes,build,yes,0.4,4.4,4.79,100,,
+014_build_right-panel-in.mov,IMG_0459.MOV,"Right side panel lifted and fitted, whole base visible",build,yes,0.3,4.2,6.51,100,,"Talking 0.8-2.2 s and at the end, muted"
+015_build_right-panel-pressed.mov,IMG_0464.MOV,Right side panel pressed down until the gap closes,build,yes,0,3.0,3.76,100,,"Talking from 0.9 s, muted"
+016_build_back-panel.mov,IMG_0465.MOV,Back panel slid down between the side panels,build,yes,0.2,3.5,3.78,100,,"Possible talking from 3.05 s, muted"
+017_together_second-frame-on.mov,IMG_0466.MOV,Second frame lowered onto the four corner posts,together,yes,1.95,3.8,4.02,100,,
+018_together_front-corner-pressed.mov,IMG_0476.MOV,"Front corner pressed until the gap closes, close-up",together,yes,0,1.7,1.75,100,,
+019_together_back-corner-pressed.mov,IMG_0479.MOV,"Back corner pressed, close-up, clear click",together,yes,0,2.3,2.38,100,,
+020_together_other-back-corner.mov,IMG_0480.MOV,Other back corner pressed,together,yes,0,1.3,1.32,100,,
+021_together_second-frame-other-angle.mov,IMG_0474.MOV,"Same second frame fitted again, from a higher angle",together,no,,,4.27,100,,Repeats IMG_0466; kept as a spare
