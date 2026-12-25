@@ -5,7 +5,8 @@
 - Part 3 (22 s): IMG_0459, 0464, 0465, 0466, 0476, 0479, 0480. Guide steps 2 to 4 done for the first drawer layer. IMG_0474 repeats 0466 and is a spare.
 - Part 4 (28 s): photos layer1 and layer2, IMG_0482, 0484, 0485, 0487, 0488, 0492. Guide step 5 up to the middle panel being shown.
 - Part 5 (28 s): photo layer3, IMG_0493, 0495, 0496, 0500, 0501, 0502, 0503. Guide step 5 finished; steps 6 to 8 done once.
+- Part 6: IMG_0504, 0505, 0507, 0509, 0510, 0511, 0512, 0513. Guide step 9: fifth layer done, sixth layer has side and back panels.
 - `edits/joined.json` joins every part so far with one music track and one logo ending. Add new shots there; photos sit in RAW/photos.
 - All used clips are viewed and logged in `clip-log.csv`. Guide text is in `guide-steps.md`. The box confirms 2 doors, 3 drawers.
-- Next: last layer (step 9), doors, top cover, rods, handles, drawers, then the finished wardrobe. Follow the file-number order.
+- Next: what goes on top of the sixth layer, doors, top cover, rods, handles, drawers, then the finished wardrobe. Follow the file-number order.
 - Final: one film, 4K, logo ending only once, finished wardrobe shown first. Keep captions off the part being fitted.

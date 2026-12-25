@@ -33,3 +33,11 @@
 032_build_upper-back-panel.mov,IMG_0501.MOV,"Fourth layer: side panels already in, back panel pushed down",build,yes,0,1.7,3.15,100,,
 033_build_u-frame-shown.mov,IMG_0502.MOV,U-shaped frame carried in and shown,build,yes,0,1.75,2.05,100,,"Talking from 1.8 s, not used"
 034_together_u-frame-on.mov,IMG_0503.MOV,"U-shaped frame pressed on top, open side to the front",together,yes,0,1.7,2.32,100,,
+035_build_fifth-layer-side-panels.mov,IMG_0504.MOV,"Two side panels shown, turned and fitted above the first U-shaped frame",build,yes,0,3.5,3.67,100,,
+036_build_fifth-layer-back-panel.mov,IMG_0505.MOV,Back panel of the fifth layer pushed down,build,yes,0,1.6,1.65,100,,
+037_build_second-u-frame-shown.mov,IMG_0507.MOV,Second U-shaped frame carried in and shown,build,yes,0.15,2.1,2.15,100,,
+038_together_second-u-frame-on.mov,IMG_0509.MOV,Second U-shaped frame pressed down on top,together,yes,0,2.2,2.3,100,,
+039_build_sixth-layer-parts.mov,IMG_0510.MOV,2 side panels and 1 back panel resting on the middle panel,build,yes,0.3,2.1,2.81,100,,
+040_build_sixth-layer-left-panel.mov,IMG_0511.MOV,Left side panel of the sixth layer fitted,build,yes,0.2,2.4,2.43,100,,
+041_build_sixth-layer-right-panel.mov,IMG_0512.MOV,"Right side panel of the sixth layer fitted, clear click at 3.25 s",build,yes,0,3.8,3.89,100,,
+042_build_sixth-layer-back-panel.mov,IMG_0513.MOV,Back panel of the sixth layer slid down into place,build,yes,0,1.9,3.28,100,,
