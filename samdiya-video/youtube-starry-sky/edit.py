@@ -49,6 +49,9 @@ for s in SHOTS:
     f.append(f"[{k+z}:a:0]aresample=48000,aformat=channel_layouts=stereo,highpass=f=110{m},afade=in:d=0.04,afade=out:st={o-i-.06:.2f}:d=0.06,volume=.5,adelay={int(at[n][0]*1000)}:all=1[n{z}]"); na.append(f"[n{z}]")
 mi = k + len(na)
 f.append(f"[{mi}:a]aresample=48000,atrim=0:{total},afade=out:st={total-1.5}:d=1.5,volume=.8[m];{''.join(na)}[m]amix=inputs={len(na)+1}:normalize=0:duration=longest,alimiter=limit=.8,apad,atrim=0:{total}[a]")
+if "--sound" in sys.argv:  # new sound only, on the finished picture in OUT
+    parts = [x.replace(f"[{k+z}:a:0]", f"[{1+z}:a:0]") for z, x in enumerate(f[-1-len(na):-1])] + [f[-1].replace(f"[{mi}:a]", f"[{1+len(na)}:a]")]
+    tmp = OUT.with_suffix(".tmp.mp4"); ff("-i", OUT, *ai, "-i", HERE / "light-music.mp3", "-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp); tmp.replace(OUT); sys.exit()
 ff(*inp, *ai, "-i", HERE / "light-music.mp3", "-filter_complex", ";".join(f), "-map", f"[{last}]", "-map", "[a]", "-t", total, "-r", FPS, "-c:v", "libx264", "-preset", "veryfast", "-crf", 17, "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT)
 ts = lambda x: f"{int(x//3600):02}:{int(x//60)%60:02}:{int(x)%60:02},{int(x*1000)%1000:03}"
 rows = [(at[c[0]][0], at[c[1]][1], c[4]) for c in CAPS]

@@ -1,8 +1,8 @@
-"""Soft background track, made from scratch for this video: 80 BPM, about 4 minutes.
+"""Soft background track, made from scratch for this video: 80 BPM, about 8 minutes.
 Usage: python3 music.py out.wav"""
 import sys, wave
 import numpy as np
-SR, BEAT, BARS = 44100, 60 / 80, 80
+SR, BEAT, BARS = 44100, 60 / 80, 160
 N = int(SR * (BARS * 4 * BEAT + 4)); L, R = np.zeros(N), np.zeros(N); rng = np.random.default_rng(3)
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 def put(s, t, g, pan=0.):
