@@ -255,5 +255,9 @@
   ]
  ],
  "photo_seconds": 11,
- "end_seconds": 3.5
+ "end_seconds": 3.5,
+ "plain": [
+  "a1",
+  "a2"
+ ]
 }

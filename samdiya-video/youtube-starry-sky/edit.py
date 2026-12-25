@@ -19,6 +19,7 @@ def shot(s):
         return ff("-loop", 1, "-framerate", FPS, "-t", d, "-i", RAW / c[6:], "-vf", f"crop=iw:iw*9/16:0:'ih*({y}+({w}-{y})*t/{d})',scale=1920:1080:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p,fade=in:d=0.3", "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     ff("-threads", 2, "-ss", i, "-t", o - i, "-i", RAW / f"IMG_{c}.MOV", "-an", "-vf",
        f"setpts=(PTS-STARTPTS)/{sp_},fps={FPS},crop=iw*{w}:ih*{w}:iw*{x}:ih*{y},scale=1920:1080:flags=lanczos,{tm(n)}", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}_0.mp4")
+    if n in E.get("plain", []): (W / f"{n}_0.mp4").replace(W / f"{n}.mp4"); return  # not stabilised: keeps the join smooth when one clip is split in two
     ff("-i", f"{n}_0.mp4", "-vf", f"vidstabdetect=shakiness=4:accuracy=9:result={n}.trf", "-f", "null", "-")
     ff("-i", f"{n}_0.mp4", "-vf", f"vidstabtransform=input={n}.trf:smoothing=40:optzoom=1:interpol=bicubic,unsharp=3:3:0.3", "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
 with ThreadPoolExecutor(3) as ex: list(ex.map(shot, SHOTS))
