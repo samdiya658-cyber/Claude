@@ -9,7 +9,8 @@
 - Part 7: IMG_0514, 0515, 0517, 0520 to 0524. From here captions use the video's own step order: 10 top cover, 11 door stop, 12 hanging rod, 13 handles (the paper guide has another order). Guide says doors go in before the cover; check the door clips and fix the order if the cover comes off again.
 - Part 8: IMG_0525, 0526, 0528, 0533 to 0536, 0538. Step 13 second handle, step 14 first drawer front.
 - `light-music.mp3` is 8 minutes long. `edit.py ... --reuse --sound` changes only the sound of a finished video.
+- Part 9: IMG_0539, 0541, 0543 to 0545, 0547, 0551, 0552. Step 14 finished, step 15 drawers in, step 16 doors in. The door order is right: the cover stays on and is pressed over the top pin.
 - `edits/joined.json` joins every part so far with one music track and one logo ending. Add new shots there; photos sit in RAW/photos.
 - All used clips are viewed and logged in `clip-log.csv`. Guide text is in `guide-steps.md`. The box confirms 2 doors, 3 drawers.
-- Next: other two drawer fronts, second rod, doors, drawers, then the finished wardrobe. Follow the file-number order.
+- Next: upper pin of the right door, second rod, then the finished wardrobe. Follow the file-number order.
 - Final: one film, 4K, logo ending only once, finished wardrobe shown first. Keep captions off the part being fitted.

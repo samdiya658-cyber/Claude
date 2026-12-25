@@ -57,3 +57,11 @@
 056_build_drawer-left-corner-a.mov,IMG_0535.MOV,"Left side of the drawer front pressed, 2 clicks",build,yes,0,1.65,1.69,100,,
 057_build_drawer-left-corner-b.mov,IMG_0536.MOV,"Left side closer, 2 clicks, hands move away",build,yes,0.6,2.2,2.31,100,,
 058_build_drawer-right-corner.mov,IMG_0538.MOV,"Right side pressed, click at 0.68 s",build,yes,0.45,2.2,2.32,100,,"Talking near 0.1-0.4 not used, after 1.5 s muted"
+059_build_drawer-inside-clips.mov,IMG_0539.MOV,"Inside clips of the drawer front pressed, 2 clicks",build,yes,0,4.95,6.08,100,,"Talking 1.8-3.6 s cut out, 5.0-5.6 s not used"
+060_build_drawer-inside-clips-wide.mov,IMG_0541.MOV,"Inside clips pressed one by one, 6 clicks",build,yes,0,17.8,17.98,100,,3 short pieces used
+061_together_drawers-1-and-2-in.mov,IMG_0543.MOV,"Bottom, middle and top drawers slid in, one long take",together,yes,1.5,16.9,26.73,100,,Top drawer taken from IMG_0544
+062_together_drawer-3-in.mov,IMG_0544.MOV,"Top drawer slid in, all three visible",together,yes,1.5,5.9,6.53,100,,
+063_together_left-door-in.mov,IMG_0545.MOV,White left door brought in and set in place,together,yes,0.4,2.96,3.0,100,,
+064_together_left-door-lower-pin.mov,IMG_0547.MOV,"Lower pin of the left door drops into the round hole, click at 0.97 s",together,yes,0,2.1,2.11,100,,
+065_together_left-door-upper-pin.mov,IMG_0551.MOV,Top cover pressed down over the upper door pin,together,yes,0.1,2.4,2.45,100,,"Talking 1.7-2.1 s, muted"
+066_together_right-door-lower-pin.mov,IMG_0552.MOV,Blue right door set into its lower hole,together,yes,0,2.84,2.89,100,,
