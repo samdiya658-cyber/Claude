@@ -16,4 +16,4 @@
 - Next: the user's changes, then the 4K file. Second hanging rod was never filmed.
 - Final: one film, 4K, logo ending only once, finished wardrobe shown first. Keep captions off the part being fitted.
 
-- Final recut: `edits/final.json` (rendered to `out/wardrobe-final-hd.mp4`). 16 weak or repeated shots out, slide at every new instruction (`slides.py`, `slide_frames`), plain cuts inside one action. `edits/joined.json` keeps the long version.
+- Final recut: `edits/final.json` (rendered to `out/wardrobe-final-hd.mp4`). 14 weak or repeated shots out, 3 finished-wardrobe shots moved, slide at every new instruction (`slides.py`, `slide_frames`), plain cuts inside one action. `edits/joined.json` keeps the long version.
