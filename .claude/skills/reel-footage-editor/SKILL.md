@@ -35,7 +35,8 @@ Real footage only. Never invent shots, and never use a reference creator's clips
 - Captions are the instructions: one numbered step at a time, one action, at most about 10 words, lower third, never over the hands or the part being fitted. Hold each for at least 3 s.
 - Write a step only from what the footage or the guide in the box shows. Ask when a step is unclear; a wrong instruction is worse than none.
 - After the first full cut, make a second pass as an editor: view one frame per second, then remove repeated shots, still shots with no information, and stills whose colour does not match the video. Check the last frame of every shortened shot: the action must be finished.
-- Slide to the next shot at each new instruction (0.36 s, eased, motion blur, caption stays still). Use plain cuts inside one action.
+- Slide only when a new numbered step starts (0.36 s, eased, motion blur, caption stays still). Use plain cuts everywhere else. Give each numbered step at most about 6 instructions.
+- Hold beauty shots of the finished product completely still (tripod stabilising). Take colour tints out of white panels, and check that prints on white stay readable. Push in slowly on still photos, with labels readable on a phone.
 - Music is light and quiet, lower again under speech. Keep clicks and other real sounds.
 - Deliver the video, an .srt file, a thumbnail, and a title, description and chapters.
 

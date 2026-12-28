@@ -941,21 +941,8 @@
    "n2",
    "0541",
    0,
-   1.6,
-   1,
-   [
-    0,
-    0,
-    1
-   ],
-   []
-  ],
-  [
-   "n2b",
-   "0541",
-   8.6,
-   10.2,
-   1,
+   1.7,
+   0.5,
    [
     0,
     0,
@@ -1195,8 +1182,8 @@
    "c1",
    "c1",
    "Unbox",
-   "Take out the assembly guide",
-   "असेंबली गाइड बाहर निकालें"
+   "Find the assembly guide on top",
+   "असेंबली गाइड सबसे ऊपर मिलेगी"
   ],
   [
    "e1",
@@ -1317,59 +1304,59 @@
   [
    "i6",
    "i6",
-   "Step 5",
+   "Step 6",
    "Take the panels for the third layer",
    "तीसरी लेयर के पैनल लें",
-   "top"
+   "side"
   ],
   [
    "i7",
    "i7",
-   "Step 5",
+   "Step 6",
    "Build the third layer the same way",
    "तीसरी लेयर भी ऐसे ही बनाएं"
   ],
   [
    "i8",
    "i8",
-   "Step 5",
+   "Step 7",
    "Take the middle panel",
    "मिडिल पैनल लें",
-   "top"
+   "side"
   ],
   [
    "j1",
    "j1",
-   "Step 5",
+   "Step 7",
    "Place the middle panel on top, smooth side up",
    "मिडिल पैनल ऊपर रखें, चिकनी तरफ ऊपर"
   ],
   [
    "j2",
    "j3",
-   "Step 5",
+   "Step 7",
    "Press every corner until it clicks",
    "हर कोने को क्लिक होने तक दबाएं"
   ],
   [
    "j4",
    "j5",
-   "Step 5",
+   "Step 7",
    "Keep the round door holes at the front",
    "दरवाज़े के गोल छेद सामने की तरफ रखें"
   ],
   [
    "j7",
    "j7",
-   "Step 6",
+   "Step 8",
    "Take 2 side panels and 1 back panel",
    "2 साइड पैनल और 1 बैक पैनल लें",
-   "top"
+   "side"
   ],
   [
    "j8",
    "j8",
-   "Step 7",
+   "Step 8",
    "Fit the side panels, then slide in the back panel",
    "साइड पैनल लगाएं, फिर बैक पैनल डालें"
   ],
@@ -1419,28 +1406,28 @@
   [
    "k5",
    "k5",
-   "Step 9",
+   "Step 10",
    "Take 2 more side panels and 1 back panel",
    "2 और साइड पैनल और 1 बैक पैनल लें"
   ],
   [
    "k6",
    "k7",
-   "Step 9",
+   "Step 10",
    "Press in one side panel on each side",
    "दोनों तरफ एक-एक साइड पैनल दबाकर लगाएं"
   ],
   [
    "k8",
    "k8",
-   "Step 9",
+   "Step 10",
    "Slide the back panel down into the slot",
    "बैक पैनल को खांचे में नीचे तक डालें"
   ],
   [
    "l1",
    "l1",
-   "Step 10",
+   "Step 11",
    "Take the top cover, ribbed side goes down",
    "टॉप कवर लें, लाइनों वाली तरफ नीचे रहेगी",
    "right"
@@ -1448,42 +1435,42 @@
   [
    "l2",
    "l3",
-   "Step 10",
+   "Step 11",
    "Place it on top and press it down",
    "इसे ऊपर रखें और नीचे दबाएं"
   ],
   [
    "l4",
    "l4",
-   "Step 11",
+   "Step 12",
    "Take the door stop",
    "डोर स्टॉप लें"
   ],
   [
    "l5",
    "l5",
-   "Step 11",
+   "Step 12",
    "Put it in the front slot under the top cover",
    "इसे टॉप कवर के नीचे आगे वाले खांचे में लगाएं"
   ],
   [
    "l6",
    "l7",
-   "Step 11",
+   "Step 12",
    "Press until it clicks",
    "क्लिक होने तक दबाएं"
   ],
   [
    "l8",
    "l8",
-   "Step 12",
+   "Step 13",
    "Fit the hanging rod into the side holders",
    "हैंगिंग रॉड को साइड के होल्डर में लगाएं"
   ],
   [
    "l9",
    "la",
-   "Step 13",
+   "Step 14",
    "Take the 2 door handles",
    "दरवाज़े के 2 हैंडल लें",
    "top"
@@ -1491,14 +1478,14 @@
   [
    "lb",
    "lb",
-   "Step 13",
+   "Step 14",
    "Put the screw in from inside the door",
    "दरवाज़े के अंदर की तरफ से स्क्रू डालें"
   ],
   [
    "lc",
    "lc",
-   "Step 13",
+   "Step 14",
    "Turn the handle onto the screw until tight",
    "हैंडल को स्क्रू पर टाइट होने तक घुमाएं",
    "right"
@@ -1506,7 +1493,7 @@
   [
    "m1",
    "m2",
-   "Step 13",
+   "Step 14",
    "Fit the second handle the same way",
    "दूसरा हैंडल भी ऐसे ही लगाएं",
    "right"
@@ -1514,7 +1501,7 @@
   [
    "m4",
    "m4",
-   "Step 14",
+   "Step 15",
    "Take the 3 drawers and 3 drawer fronts",
    "3 ड्रॉअर और 3 ड्रॉअर फ्रंट लें",
    "top"
@@ -1522,94 +1509,94 @@
   [
    "m5",
    "m5",
-   "Step 14",
+   "Step 15",
    "Press the front onto the drawer, from end to end",
    "फ्रंट को ड्रॉअर पर एक सिरे से दूसरे सिरे तक दबाएं"
   ],
   [
    "m6",
    "m6",
-   "Step 14",
+   "Step 15",
    "Turn the drawer the right way up",
    "ड्रॉअर को सीधा करें"
   ],
   [
    "m7",
    "m9",
-   "Step 14",
+   "Step 15",
    "Press both sides until they click",
    "दोनों तरफ क्लिक होने तक दबाएं"
   ],
   [
    "n1",
    "n1b",
-   "Step 14",
+   "Step 15",
    "Press the inside clips until they click",
    "अंदर के क्लिप क्लिक होने तक दबाएं"
   ],
   [
    "n2",
-   "n2b",
-   "Step 14",
+   "n2",
+   "Step 15",
    "Fit the other 2 drawer fronts the same way",
    "बाकी 2 ड्रॉअर फ्रंट भी ऐसे ही लगाएं"
   ],
   [
    "n3",
    "n3",
-   "Step 15",
+   "Step 16",
    "Slide in the bottom drawer first",
    "पहले सबसे नीचे वाला ड्रॉअर डालें",
-   "top"
+   "sideright"
   ],
   [
    "n4",
    "n4",
-   "Step 15",
+   "Step 16",
    "Then slide in the middle drawer",
    "फिर बीच वाला ड्रॉअर डालें",
-   "top"
+   "sideright"
   ],
   [
    "n5",
    "n5",
-   "Step 15",
+   "Step 16",
    "Slide in the top drawer last",
    "आखिर में ऊपर वाला ड्रॉअर डालें",
-   "top"
+   "sideright"
   ],
   [
    "n6",
    "n6",
-   "Step 16",
+   "Step 17",
    "Bring the left door to its place",
    "बाएं दरवाज़े को उसकी जगह पर लाएं"
   ],
   [
    "n7",
    "n7b",
-   "Step 16",
+   "Step 17",
    "Put the bottom door pin into the round hole",
    "दरवाज़े की नीचे वाली पिन गोल छेद में डालें"
   ],
   [
    "n8",
    "n8b",
-   "Step 16",
+   "Step 17",
    "Press the top cover down over the top pin",
    "टॉप कवर को ऊपर वाली पिन पर नीचे दबाएं"
   ],
   [
    "n9",
    "p1",
-   "Step 16",
+   "Step 17",
    "Fit the right door the same way",
    "दायां दरवाज़ा भी ऐसे ही लगाएं"
   ],
   [
    "p2",
    "p3",
-   "Step 17",
+   "Step 18",
    "Check that both doors close smoothly",
    "देखें कि दोनों दरवाज़े आराम से बंद होते हैं"
   ],
@@ -1618,34 +1605,35 @@
    "q4",
    "Done",
    "Your wardrobe is ready",
-   "आपका वॉर्डरोब तैयार है"
+   "आपका वॉर्डरोब तैयार है",
+   "sideright"
   ]
  ],
  "labels": [
   [
    "3 drawers",
    215,
-   540
+   570
   ],
   [
    "Side panels",
-   335,
-   345
+   330,
+   340
   ],
   [
    "2 hanging rods",
    850,
-   215
+   205
   ],
   [
    "Fittings",
-   660,
+   625,
    395
   ],
   [
    "Middle panel",
-   905,
-   405
+   925,
+   425
   ],
   [
    "Support frames",
@@ -1664,12 +1652,12 @@
   ],
   [
    "3 drawer fronts",
-   1290,
-   700
+   1300,
+   745
   ],
   [
    "Back panels",
-   1610,
+   1640,
    560
   ]
  ],
@@ -1746,7 +1734,6 @@
   "l9",
   "la",
   "n6",
-  "n6b",
   "n7",
   "n7b",
   "n8",
@@ -1755,12 +1742,75 @@
   "n9b"
  ],
  "slide_frames": 18,
- "slides": [
+ "slides": [],
+ "photo_look": "eq=gamma=1.35:contrast=1.05:saturation=1.05",
+ "slide_on": "step",
+ "tripod": [
+  "q1",
   "q2",
-  "ph",
-  "n2b",
-  "p3",
   "q4"
  ],
- "photo_look": "eq=gamma=1.35:contrast=1.05:saturation=1.05"
+ "zoom": {
+  "ph": [
+   0.5,
+   0.45,
+   1.08,
+   425
+  ],
+  "c1": [
+   0.52,
+   0.26,
+   1.75,
+   110
+  ]
+ },
+ "look": {
+  "q1": "lutyuv=y='between(val,16.0,125.5-0.01)*(16.0+(val-16.0)*0.9700)+between(val,125.5,191.2-0.01)*(122.2+(val-125.5)*0.7667)+between(val,191.2,217.5-0.01)*(172.6+(val-191.2)*1.5417)+between(val,217.5,235.0-0.01)*(213.1+(val-217.5)*1.2500)+gte(val,235)*val',unsharp=9:9:0.4",
+  "q3": "lutyuv=y='between(val,16.0,125.5-0.01)*(16.0+(val-16.0)*0.9700)+between(val,125.5,191.2-0.01)*(122.2+(val-125.5)*0.7667)+between(val,191.2,217.5-0.01)*(172.6+(val-191.2)*1.5417)+between(val,217.5,235.0-0.01)*(213.1+(val-217.5)*1.2500)+gte(val,235)*val',unsharp=9:9:0.4",
+  "q4": "lutyuv=y='between(val,16.0,125.5-0.01)*(16.0+(val-16.0)*0.9700)+between(val,125.5,191.2-0.01)*(122.2+(val-125.5)*0.7667)+between(val,191.2,217.5-0.01)*(172.6+(val-191.2)*1.5417)+between(val,217.5,235.0-0.01)*(213.1+(val-217.5)*1.2500)+gte(val,235)*val',unsharp=9:9:0.4"
+ },
+ "clean_whites": {
+  "skip": [
+   "a1",
+   "a2",
+   "a4",
+   "b1"
+  ]
+ },
+ "rings": {
+  "j4": [
+   [
+    0,
+    936,
+    564
+   ],
+   [
+    0.8,
+    966,
+    588
+   ],
+   [
+    1.6,
+    1016,
+    596
+   ]
+  ],
+  "j5": [
+   [
+    0,
+    934,
+    536
+   ],
+   [
+    1.0,
+    938,
+    539
+   ],
+   [
+    2.1,
+    980,
+    548
+   ]
+  ]
+ }
 }
