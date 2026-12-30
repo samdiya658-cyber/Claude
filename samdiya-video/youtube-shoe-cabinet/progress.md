@@ -19,3 +19,11 @@ Format: YouTube section of `.claude/skills/reel-footage-editor`, same style as `
 6. Put the doors (C) into the lower notch of the connectors.
 7. Repeat for the next layers.
 Parts: A 20, B 9, C 6, D 6, connectors 24, buckles 36, hammer 1, magnets 12, handles 6, baffles 2 + 2.
+
+## Full video (after "Can't we make entire installation video", 30 December)
+- `edits/full.json`, 2:14, 13 steps. Steps 1 to 7 filmed; steps 8 to 13 are a 3D drawing (`drawing/scene.js`, rendered by `drawing/render.mjs`, needs `three` and `esbuild` in a scratch folder), marked "3D drawing" on screen.
+- Finished cabinet at the start and end: first photo of the store product "premium-heavy-duty-6-door-18-layer-plastic-shoe-storage-cabinet-dustproof-modular-shoe-organizer-grey".
+- Sources: guide steps 4 to 7 for connectors, top panels, doors and layers; store photos for the handles and the wavy boards.
+- Magnets have no step: neither the guide nor the clips show where they go. ASK THE OWNER.
+- `../youtube-starry-sky/align.py` lines up the stop-motion set (run on s1 to s5 after the shots are rendered).
+- Next render: change the label "4 baffles" to "4 wavy boards" so it matches step 13, and add the magnet step once the owner answers.

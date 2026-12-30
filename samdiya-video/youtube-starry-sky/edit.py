@@ -19,12 +19,14 @@ ZOOM = E.get("zoom", {}); LOOK = E.get("look", {}); TRIPOD = E.get("tripod", [])
 def shot(s):
     n, c, i, o, sp_, (x, y, w), _ = s; d = (o - i) / sp_
     if (W / f"{n}.mp4").exists() and "--reuse" in sys.argv: return
+    if c.startswith("draw:"):  # a finished 1920x1080, 50 fps picture file, used as it is (drawings, moving photos)
+        return ff("-ss", i, "-i", RAW / c[5:], "-an", "-vf", f"setpts=(PTS-STARTPTS)/{sp_},fps={FPS}", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     if n == "ph" and n in ZOOM:  # parts photo with its labels, slowly growing
         inp = ["-loop", 1, "-framerate", FPS, "-t", d, "-i", RAW / c[6:]]; g = f"[0:v]crop=iw:iw*9/16:0:ih*{y},scale=1920:1080:flags=lanczos:out_color_matrix=bt709:out_range=tv,setsar=1,{E.get('photo_look', 'null')},format=yuv420p[b0]"
         for z in range(len(LABELS)): a = .5 + z * .5; inp += ["-loop", 1, "-framerate", FPS, "-t", d - a, "-i", f"cards/lab{z}.png"]; g += f";[{z+1}:v]format=rgba,fade=in:d=0.2:alpha=1,setpts=PTS+{a}/TB[l{z}];[b{z}][l{z}]overlay=eof_action=pass[b{z+1}]"
         return ff(*inp, "-filter_complex", g + f";[b{len(LABELS)}]{zoom(*ZOOM[n])},format=yuv420p[v]", "-map", "[v]", "-t", d, "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     if c.startswith("photo:"):  # crop is (0, start y, end y) as share of height: a slow vertical move
-        return ff("-loop", 1, "-framerate", FPS, "-t", d, "-i", RAW / c[6:], "-vf", f"crop=iw:iw*9/16:0:'ih*({y}+({w}-{y})*t/{d})',scale=1920:1080:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p,{E.get('photo_look', 'null')}" + ("" if E.get("slide_frames") else ",fade=in:d=0.3"), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
+        return ff("-loop", 1, "-framerate", FPS, "-t", d, "-i", RAW / c[6:], "-vf", f"crop=iw:iw*9/16:0:'ih*({y}+({w}-{y})*t/{d})',scale=1920:1080:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p,{LOOK.get(n, E.get('photo_look', 'null'))}" + ("" if E.get("slide_frames") else ",fade=in:d=0.3"), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     ff("-threads", 2, "-ss", i, "-t", o - i, "-i", RAW / f"IMG_{c}.MOV", "-an", "-vf",
        f"setpts=(PTS-STARTPTS)/{sp_},fps={FPS},crop=iw*{w}:'min(ih,iw*{w}*9/16)':iw*{x}:ih*{y},scale={'3840:2160' if n in ZOOM else '1920:1080'}:flags=lanczos,{tm(n)}", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}_0.mp4")
     if n in E.get("plain", []): (W / f"{n}_0.mp4").replace(W / f"{n}.mp4"); return  # not stabilised: keeps the join smooth when one clip is split in two
@@ -84,7 +86,7 @@ for n, a, b in times:
 na = []; ai = []
 for s in SHOTS:
     n, c, i, o, v, _, q = s
-    if v != 1 or c.startswith("photo"): continue
+    if v != 1 or c.startswith(("photo", "draw")): continue
     ai += ["-ss", i, "-t", o - i, "-i", RAW / f"IMG_{c}.MOV"]; m = "".join(f",volume=0:enable='between(t,{a-i:.2f},{b-i:.2f})'" for a, b in q); z = len(na)
     f.append(f"[{k+z}:a:0]aresample=48000,aformat=channel_layouts=stereo,highpass=f=110{m},afade=in:d=0.04,afade=out:st={o-i-.06:.2f}:d=0.06,volume=.5,adelay={int(at[n][0]*1000)}:all=1[n{z}]"); na.append(f"[n{z}]")
 mi = k + len(na)
