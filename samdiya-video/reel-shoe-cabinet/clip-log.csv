@@ -1,0 +1,10 @@
+New name,Original name,What it contains,Stage,Use,Best from,Best to,Length,FPS,Size,Note
+001_box_cut-tape-and-open.mov,IMG_0892.MOV,"Person cuts the tape and opens the box, printed Plastic Cabinet",box,yes,1.5,8.0,9.2,100,4K vertical,Cut the tape 1.5 to 3.1; flaps open 5.3 to 7.7
+002_unbox_parts-slide-out.mov,IMG_0893.MOV,"Box on its side, bags of parts slide out",unbox,yes,1.2,3.4,3.5,100,4K vertical,
+003_unbox_wrapped-parts.mov,IMG_0894.MOV,"Camera moves from the small parts to the wrapped panels, hammer and guide",unbox,maybe,1.5,5.5,7.4,100,4K vertical,Everything still in plastic
+004_unbox_all-parts.mov,IMG_0900.MOV,"Camera moves across all parts, unwrapped and in order",unbox,yes,0.7,6.0,8.0,30,Full HD vertical,No slow motion
+005_build_first-two-panels.mov,IMG_0902.MOV,Two bottom panels are placed side by side on the floor,build,yes,0.2,1.8,3.8,30,Full HD horizontal,"Sides must be cropped, no slow motion"
+,photo parts-close,All parts from above,unbox,yes,,,,,,
+,photo parts-wide,All parts from above with more floor,unbox,spare,,,,,,Damaged floor patch and plant base visible
+,photo guide,Both pages of the paper guide,extra,no,,,,,,Used to follow the steps
+,photo first-two-panels,Two bottom panels on the floor in front of the green wall,build,maybe,,,,,,Good place for the finished shot
