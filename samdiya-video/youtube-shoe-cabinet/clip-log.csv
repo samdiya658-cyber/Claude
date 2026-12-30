@@ -15,3 +15,11 @@ New name,Original name,What it contains,Stage,Use,Best from,Best to,Length,FPS,S
 010_build_stop-motion-4.mov,IMG_0910.MOV,"Fourth connector, front middle",build,yes,0.1,0.5,1.73,30,Full HD horizontal,"Set 4 of 5, warmer light"
 011_build_stop-motion-5.mov,IMG_0911.MOV,All six connectors in place,build,yes,0.1,0.8,2.17,30,Full HD horizontal,"Set 5 of 5, bluer light"
 012_build_connector-close-up.mov,IMG_0916.MOV,Close-up: a connector is pushed onto the panel corner,build,yes,0,1.3,1.5,30,Full HD horizontal,Best build shot so far
+013_build_press-panels-in.mov,IMG_0917.MOV,Hands press the middle and outer connectors fully onto both bottom panels,build,yes,0.3,7.0,7.27,30,Full HD horizontal,May be sped up
+014_build_bring-back-panels.mov,IMG_0922.MOV,Person walks in and stands two large panels on the back edge,build,yes,0.9,3.6,4.32,100,4K horizontal,Colour shifts from blue to grey during the clip; correct it
+015_build_back-panel-close-up.mov,IMG_0924.MOV,Close-up: left large panel slides down into the connectors,build,yes,0.3,3.2,3.88,100,4K horizontal,
+016_build_second-back-panel.mov,IMG_0925.MOV,Right large panel is pushed down until the gap closes,build,yes,0.3,4.2,4.48,100,4K horizontal,
+017_build_show-side-panels.mov,IMG_0930.MOV,Person brings three smaller side panels and fans them out,build,yes,0.9,3.6,4.14,100,4K horizontal,Good place for a part label
+018_build_left-side-panel.mov,IMG_0932.MOV,Left side panel goes into the connectors,build,yes,0.7,3.2,3.34,100,4K horizontal,
+,photo six-connectors,"Both bottom panels with all six connectors, vertical",build,spare,,,,,,
+,photo back-panels-in,"Both back panels standing on the base, vertical",build,spare,,,,,,
