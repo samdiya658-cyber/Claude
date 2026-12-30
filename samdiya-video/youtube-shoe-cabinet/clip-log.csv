@@ -23,3 +23,10 @@ New name,Original name,What it contains,Stage,Use,Best from,Best to,Length,FPS,S
 018_build_left-side-panel.mov,IMG_0932.MOV,Left side panel goes into the connectors,build,yes,0.7,3.2,3.34,100,4K horizontal,
 ,photo six-connectors,"Both bottom panels with all six connectors, vertical",build,spare,,,,,,
 ,photo back-panels-in,"Both back panels standing on the base, vertical",build,spare,,,,,,
+019_build_right-side-panel.mov,IMG_0933.MOV,Right side panel goes into the connectors,build,yes,0.9,4.1,4.25,100,4K horizontal,
+020_build_middle-panel.mov,IMG_0934.MOV,Middle panel slides in between the two halves,build,yes,1.2,3.7,3.88,100,4K horizontal,"Starts very blue, correct the colour"
+021_build_show-buckles-wide.mov,IMG_0939.MOV,"Hand shows the small black buckles, wide",build,maybe,0.3,1.5,2.78,100,4K horizontal,Similar to 022
+022_build_show-buckles-close.mov,IMG_0941.MOV,"Hand shows the small black buckles, closer",build,yes,0.4,2.6,2.97,100,4K horizontal,Better than 021; colour shifts at the start; label here
+023_build_fit-buckle-wide.mov,IMG_0943.MOV,Buckle is fitted on the front edge of the left side panel,build,yes,0.5,5.5,5.86,100,4K horizontal,May be sped up
+024_build_fit-buckle-close.mov,IMG_0944.MOV,"Close-up: buckle clips onto the bare wire, hook facing in, hand moves away",build,yes,0.3,4.3,4.45,100,4K horizontal,"Best buckle shot, keep at normal speed"
+,photo sides-in,"Both back panels and all three side panels in place, vertical",build,spare,,,,,,
