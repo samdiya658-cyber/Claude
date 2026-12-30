@@ -26,14 +26,26 @@ def shot(s):
     if c.startswith("photo:"):  # crop is (0, start y, end y) as share of height: a slow vertical move
         return ff("-loop", 1, "-framerate", FPS, "-t", d, "-i", RAW / c[6:], "-vf", f"crop=iw:iw*9/16:0:'ih*({y}+({w}-{y})*t/{d})',scale=1920:1080:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p,{E.get('photo_look', 'null')}" + ("" if E.get("slide_frames") else ",fade=in:d=0.3"), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     ff("-threads", 2, "-ss", i, "-t", o - i, "-i", RAW / f"IMG_{c}.MOV", "-an", "-vf",
-       f"setpts=(PTS-STARTPTS)/{sp_},fps={FPS},crop=iw*{w}:ih*{w}:iw*{x}:ih*{y},scale={'3840:2160' if n in ZOOM else '1920:1080'}:flags=lanczos,{tm(n)}", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}_0.mp4")
+       f"setpts=(PTS-STARTPTS)/{sp_},fps={FPS},crop=iw*{w}:'min(ih,iw*{w}*9/16)':iw*{x}:ih*{y},scale={'3840:2160' if n in ZOOM else '1920:1080'}:flags=lanczos,{tm(n)}", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}_0.mp4")
     if n in E.get("plain", []): (W / f"{n}_0.mp4").replace(W / f"{n}.mp4"); return  # not stabilised: keeps the join smooth when one clip is split in two
     if n in TRIPOD:
         ff("-i", f"{n}_0.mp4", "-vf", f"vidstabdetect=shakiness=8:accuracy=15:stepsize=4:mincontrast=0.2:tripod=1:result={n}.trf", "-f", "null", "-")
         return ff("-i", f"{n}_0.mp4", "-vf", f"vidstabtransform=input={n}.trf:tripod=1:optzoom=1:interpol=bicubic,unsharp=3:3:0.3,{LOOK.get(n, 'null')},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     ff("-i", f"{n}_0.mp4", "-vf", f"vidstabdetect=shakiness=4:accuracy=9:result={n}.trf", "-f", "null", "-")
     ff("-i", f"{n}_0.mp4", "-vf", f"vidstabtransform=input={n}.trf:smoothing=40:optzoom=1:interpol=bicubic,unsharp=3:3:0.3,{zoom(*ZOOM[n]) + ',scale=1920:1080:flags=lanczos,' if n in ZOOM else ''}{LOOK.get(n, 'null')},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
-with ThreadPoolExecutor(3) as ex: list(ex.map(shot, SHOTS))
+BAL = E.get("balance", {})  # balance: {"target": [r, g, b], "patch": {shot: [x, y, w, h]}}, a patch of plain panel that stays in view
+def finish(s):
+    n = s[0]; done = W / f"{n}.mp4"
+    if done.exists() and "--reuse" in sys.argv: return
+    raw = W / f"{n}_b.mp4"  # the shot before balancing; delete only NAME.mp4 to try another colour quickly
+    if not (raw.exists() and "--reuse" in sys.argv):
+        shot(s)
+        if n in BAL.get("patch", {}): done.replace(raw)
+    if n in BAL.get("patch", {}):
+        from balance import balance
+        print(n, balance(raw, done, BAL["patch"][n], BAL.get("targets", {}).get(n, BAL["target"]), even=n in BAL.get("even", [])), flush=True)
+with ThreadPoolExecutor(3) as ex: list(ex.map(finish, SHOTS))
+if "--shots" in sys.argv: sys.exit()
 t = 0; at = {}
 N = E.get("slide_frames", 0)
 STEP = {c[0] for a, c in zip([[0, 0, ""]] + CAPS, CAPS) if a[2] != c[2]}  # first shot of each new step

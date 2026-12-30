@@ -30,3 +30,13 @@ New name,Original name,What it contains,Stage,Use,Best from,Best to,Length,FPS,S
 023_build_fit-buckle-wide.mov,IMG_0943.MOV,Buckle is fitted on the front edge of the left side panel,build,yes,0.5,5.5,5.86,100,4K horizontal,May be sped up
 024_build_fit-buckle-close.mov,IMG_0944.MOV,"Close-up: buckle clips onto the bare wire, hook facing in, hand moves away",build,yes,0.3,4.3,4.45,100,4K horizontal,"Best buckle shot, keep at normal speed"
 ,photo sides-in,"Both back panels and all three side panels in place, vertical",build,spare,,,,,,
+025_build_back-buckle-close.mov,IMG_0949.MOV,Close-up of a double buckle fitted at the back of the middle panel,build,spare,0.2,2.8,2.98,100,4K horizontal,Nothing moves
+026_build_fit-back-buckle.mov,IMG_0950.MOV,A buckle is clipped on at the back edge from behind,build,yes,0.2,4.1,4.23,30,Full HD vertical,Cropped so a little soft
+027_build_all-buckles-orbit.mov,IMG_0952.MOV,Camera moves around the middle panel with its buckles,build,spare,0.3,4.0,4.27,30,Full HD vertical,The photo shows it better
+028_build_lower-shelves.mov,IMG_0954.MOV,Both lower shelves are placed at the same time,build,yes,0.5,2.7,2.76,100,4K horizontal,
+029_build_press-back-corners.mov,IMG_0956.MOV,Hand presses the back corners of a shelf into the buckles,build,yes,0.1,3.9,4.11,100,4K horizontal,
+030_build_press-front-corners.mov,IMG_0957.MOV,Hands press the front corners of a shelf into the buckles,build,yes,0.1,4.4,4.5,100,4K horizontal,Talking muted
+031_build_press-front-corners-2.mov,IMG_0958.MOV,Second take of 030,build,spare,0.1,5.2,5.44,100,4K horizontal,
+032_build_upper-shelf.mov,IMG_0959.MOV,Upper shelf is placed and all corners are pressed in,build,yes,0.1,6.2,6.36,100,4K horizontal,
+,photo all-buckles,All 12 buckles of the first layer in place,build,yes,,,,,Vertical,Cropped
+,3 photos right-shelves,Shelves in the right half only,build,spare,,,,,Vertical,Does not match the clips where both halves are filled

@@ -6,7 +6,10 @@ Format: YouTube section of `.claude/skills/reel-footage-editor`, same style as `
 - Batch 3 logged: IMG_0917, 0922, 0924, 0925, 0930, 0932 and 2 photos.
 - CONFLICT: the paper guide fits side panels and buckles before the back panels; the footage fits the back panels first. Owner asked on 30 December, no answer yet. The whole shoot uses the clip order, so captions follow the clips unless the owner says otherwise.
 - Batch 4 logged: IMG_0933, 0934, 0939, 0941, 0943, 0944 and 1 photo.
-- Next: clips after IMG_0944.
+- Batch 5 logged: IMG_0949, 0950, 0952, 0954, 0956 to 0959 and 4 photos. Owner wrote "This is the final clips".
+- First cut made: 1:27, steps 1 to 7, `edits/first-cut.json`, run with `../youtube-starry-sky/edit.py` (new: `balance` keeps panel colour steady, vertical clips crop to 16:9). Output `../out/shoe-cabinet-first-cut.mp4`.
+- NOT FILMED: top panels, upper two layers, magnets, handles, doors, baffles, finished cabinet, cabinet in use. The film stops with the first layer open. Asked the owner for these.
+- Part counts on screen come from the paper guide, not counted in the footage.
 ## Guide: Shoe cabinet 2 x 9, 6 doors
 1. Join 2 bottom panels (A) and 3 side panels (B) with connectors, pushed fully in, all facing the same way. No back or top panels yet.
 2. Fit the buckles in the middle of the side panels, hooks facing in.
