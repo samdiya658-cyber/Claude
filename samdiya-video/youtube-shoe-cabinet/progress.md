@@ -1,8 +1,8 @@
-# Shoe cabinet Reel (9:16, about 35 s)
-Format: `.claude/skills/reel-footage-editor`. No product name on screen unless asked. Edit only after "all clips sent".
+# Shoe cabinet YouTube video (16:9)
+Format: YouTube section of `.claude/skills/reel-footage-editor`, same style as `../youtube-starry-sky` version 3 (18-step style captions, slide only at a new step, clean whites off unless needed). No product name on screen. Owner chose horizontal on 30 December.
 - Batch 1 logged: IMG_0892, 0893, 0894, 0900, 0902 and 4 photos.
 - Batch 2 logged: IMG_0906 to 0911, 0916. 0907 to 0911 are a stop-motion set: keep order, quick cuts, match their colour and line up the panels.
-- Horizontal clips: wide shots full width with a soft extended floor behind, close-ups cropped to fill.
+- Vertical clips 0892, 0893, 0894, 0900: crop to 16:9 around the action; the first three are 4K so they stay sharp. 0900 is Full HD, prefer the parts photo for labels.
 - Next: clips after IMG_0916.
 ## Guide: Shoe cabinet 2 x 9, 6 doors
 1. Join 2 bottom panels (A) and 3 side panels (B) with connectors, pushed fully in, all facing the same way. No back or top panels yet.
