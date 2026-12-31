@@ -18,3 +18,8 @@ Reference: the owner's uploaded reel (12.1 s of picture, 720x1280, 30 fps). Neve
 - Colour: strong greens, orange and yellow; bright, almost white sky; clear blacks.
 - Music: taken from the reel, starts at 0.0, about 94 beats a minute. First drop near 0.8 s.
 - The reference repeats frames in slow motion, so it steps slightly. Make new frames instead if the raw clip is under 100 fps.
+
+## First reel made with it (31 December)
+Raw: 6.8 s, 4K, 60 fps, horizontal. Used 0.00-6.16 s; after that the middle person breaks the pose.
+Order: raw to SDR 1440x810 (`sdr.mkv`), `floor.py` (carpet tracking), `track.py` (wall tracking), `slowmo.py` (speeds and in-between frames, RIFE 4.6 model run with ncnn), `plate.py ... 7` (carpet without people, extended), `reel.py` (vertical picture, text, colour), then the reference sound.
+The hand-marked spots in `plate.py` belong to this clip only.
