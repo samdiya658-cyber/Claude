@@ -12,21 +12,22 @@ class Warp(ncnn.Layer):
 KEEP = []
 def make(): KEEP.append(Warp()); return KEEP[-1]
 def drop(l): pass
-if __name__ == "__main__":
-    src, model, out, me, n = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]); os.makedirs(out, exist_ok=True)
+def run(src, model, out, me, n, WANT):  # WANT: the raw frame number (with a fraction) for every reel frame; None = skip
+    N = len(WANT); os.makedirs(out, exist_ok=True)
     net = ncnn.Net(); net.opt.num_threads = 2; net.opt.use_fp16_packed = net.opt.use_fp16_storage = net.opt.use_fp16_arithmetic = net.opt.use_bf16_storage = net.opt.use_packing_layout = False; net.register_custom_layer("rife.Warp", make, drop); net.load_param(model + "/flownet.param"); net.load_model(model + "/flownet.bin")
-    jobs = [i for i in range(N) if i % n == me and not os.path.exists(f"{out}/{i:04d}.png")]; need = {int(WANT[i]) + k for i in jobs for k in (0, 1)}; F = {}; c = cv2.VideoCapture(src); k = 0
+    jobs = [i for i in range(N) if WANT[i] is not None and i % n == me and not os.path.exists(f"{out}/{i:04d}.png")]; need = {int(WANT[i]) + k for i in jobs for k in (0, 1)}; F = {}; c = cv2.VideoCapture(src); k = 0
     while need and k <= max(need):
         ok, f = c.read()
         if not ok: break
         if k in need: F[k] = f
         k += 1
-    pad = lambda f: np.ascontiguousarray(cv2.copyMakeBorder(f, 0, -f.shape[0] % 32, 0, 0, cv2.BORDER_REPLICATE)[..., ::-1].transpose(2, 0, 1).astype(np.float32) / 255)
+    pad = lambda f: np.ascontiguousarray(cv2.copyMakeBorder(f, 0, -f.shape[0] % 32, 0, -f.shape[1] % 32, cv2.BORDER_REPLICATE)[..., ::-1].transpose(2, 0, 1).astype(np.float32) / 255)
     for i in jobs:
         a = int(WANT[i]); t = WANT[i] - a; f = F[a]
         if t > .95: f = F[a + 1]
         elif t > .05:
             A, B = pad(F[a]), pad(F[a + 1]); T = np.full((1,) + A.shape[1:], t, np.float32); M = [ncnn.Mat(v).clone() for v in (A, B, T)]  # keep these alive while the model runs
             ex = net.create_extractor(); [ex.input(f"in{k}", m) for k, m in enumerate(M)]; r, o = ex.extract("out0")
-            f = (np.array(o).transpose(1, 2, 0)[:F[a].shape[0], :, ::-1].clip(0, 1) * 255).round().astype(np.uint8)
+            f = (np.array(o).transpose(1, 2, 0)[:F[a].shape[0], :F[a].shape[1], ::-1].clip(0, 1) * 255).round().astype(np.uint8)
         cv2.imwrite(f"{out}/{i:04d}.tmp.png", f, [cv2.IMWRITE_PNG_COMPRESSION, 1]); os.replace(f"{out}/{i:04d}.tmp.png", f"{out}/{i:04d}.png")
+if __name__ == "__main__": run(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), WANT)

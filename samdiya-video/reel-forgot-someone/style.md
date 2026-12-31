@@ -19,3 +19,7 @@ Reference: the owner's second uploaded reel (16.07 s, 720x1280, 30 fps, 482 fram
 - Colour: warm yellow light, rich reds and greens, deep blacks; second half a little darker and more saturated.
 - Sound: taken from the reel, starts at 0.0. Level rises at 6.1 s, falls almost silent 10.6-11.5 s, returns at 11.6 s: the turn must land there.
 - The reference holds each slow frame twice; make in-between frames instead (`../reel-walk-turn/slowmo.py`).
+
+## First reel made with it (31 December)
+Raw: IMG_8933 (forgets, leaves) then IMG_8932 (comes back with the partner), both vertical Full HD, 30 fps, about 7.6 s. Part 2 runs at exactly half speed, so every second frame is real and the others are created.
+Order: raw to SDR `a.mkv` (8932) and `b.mkv` (8933), `track.py` on each, `times.py` (slow motion), `reel.py` (steady, colour, text, black flash), then the reference sound. Font: Chonburi; emoji: Noto Color Emoji.
