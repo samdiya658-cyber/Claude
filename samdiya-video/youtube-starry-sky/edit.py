@@ -97,6 +97,7 @@ if "--sound" in sys.argv:  # new sound only, on the finished picture in OUT
 ff(*inp, *ai, "-i", HERE / "light-music.mp3", "-filter_complex", ";".join(f), "-map", f"[{last}]", "-map", "[a]", "-t", total, "-r", FPS, "-c:v", "libx264", "-preset", "veryfast", "-crf", 17, "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUT)
 ts = lambda x: f"{int(x//3600):02}:{int(x//60)%60:02}:{int(x)%60:02},{int(x*1000)%1000:03}"
 rows = [(at[c[0]][0], at[c[1]][1] - (gap if NX.get(c[1]) else 0), c[4]) for c in CAPS]
+rows += [(at[a][0], at[b][1], x) for a, b, x in E.get("srt", [])]  # subtitles for shots that carry their own text
 if LABELS: rows.append((lab0, lab1 - N / FPS, "बॉक्स में ये सभी पार्ट्स हैं"))
 rows.sort()
 if END_S: rows.append((end0, total, "samdiya.com से खरीदें"))

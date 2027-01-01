@@ -18,3 +18,4 @@
 
 - Final recut: `edits/final.json` (rendered to `out/wardrobe-final-hd.mp4`). 14 weak or repeated shots out, 3 finished-wardrobe shots moved, slide at every new instruction (`slides.py`, `slide_frames`), plain cuts inside one action. `edits/joined.json` keeps the long version.
 - Version 3 (`out/wardrobe-v3-hd.mp4`, same `edits/final.json`): opening and last shot held still, door print clearer, guide zoom, bigger part labels, 18 numbered steps, rings on the door holes, tint removed from white panels (`whites.py`), slides only at a new step. Still missing footage: fitting the hanging rod, wardrobe in use.
+- Version 4 (`out/wardrobe-v4-hd.mp4`, `edits/models.json`): first two shots (finished wardrobe, door close-up) removed, so it opens on the unboxing; `models.mjs` pages with the owner's 8 model photos before the logo. The photos are not in git.
