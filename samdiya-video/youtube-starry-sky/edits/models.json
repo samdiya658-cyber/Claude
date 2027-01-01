@@ -1726,7 +1726,23 @@
   "n8",
   "n8b",
   "n9",
-  "n9b"
+  "n9b",
+  "q4",
+  "q3",
+  "b1",
+  "n5",
+  "l8",
+  "j9",
+  "k7",
+  "k3",
+  "k8",
+  "n3",
+  "m5",
+  "n2",
+  "a4",
+  "h8",
+  "j7",
+  "h4"
  ],
  "slide_frames": 18,
  "slides": [
@@ -1734,9 +1750,7 @@
  ],
  "photo_look": "eq=gamma=1.35:contrast=1.05:saturation=1.05",
  "slide_on": "step",
- "tripod": [
-  "q4"
- ],
+ "tripod": [],
  "zoom": {
   "ph": [
    0.5,
@@ -1753,7 +1767,21 @@
  },
  "look": {
   "q3": "lutyuv=y='between(val,16.0,125.5-0.01)*(16.0+(val-16.0)*0.9700)+between(val,125.5,191.2-0.01)*(122.2+(val-125.5)*0.7667)+between(val,191.2,217.5-0.01)*(172.6+(val-191.2)*1.5417)+between(val,217.5,235.0-0.01)*(213.1+(val-217.5)*1.2500)+gte(val,235)*val',unsharp=9:9:0.4",
-  "q4": "lutyuv=y='between(val,16.0,125.5-0.01)*(16.0+(val-16.0)*0.9700)+between(val,125.5,191.2-0.01)*(122.2+(val-125.5)*0.7667)+between(val,191.2,217.5-0.01)*(172.6+(val-191.2)*1.5417)+between(val,217.5,235.0-0.01)*(213.1+(val-217.5)*1.2500)+gte(val,235)*val',unsharp=9:9:0.4"
+  "q4": "lutyuv=y='between(val,16.0,125.5-0.01)*(16.0+(val-16.0)*0.9700)+between(val,125.5,191.2-0.01)*(122.2+(val-125.5)*0.7667)+between(val,191.2,217.5-0.01)*(172.6+(val-191.2)*1.5417)+between(val,217.5,235.0-0.01)*(213.1+(val-217.5)*1.2500)+gte(val,235)*val',unsharp=9:9:0.4",
+  "b1": "unsharp=3:3:0.3",
+  "n5": "unsharp=3:3:0.3",
+  "l8": "unsharp=3:3:0.3",
+  "j9": "unsharp=3:3:0.3",
+  "k7": "unsharp=3:3:0.3",
+  "k3": "unsharp=3:3:0.3",
+  "k8": "unsharp=3:3:0.3",
+  "n3": "unsharp=3:3:0.3",
+  "m5": "unsharp=3:3:0.3",
+  "n2": "unsharp=3:3:0.3",
+  "a4": "unsharp=3:3:0.3",
+  "h8": "unsharp=3:3:0.3",
+  "j7": "unsharp=3:3:0.3",
+  "h4": "unsharp=3:3:0.3"
  },
  "clean_whites": {
   "skip": [

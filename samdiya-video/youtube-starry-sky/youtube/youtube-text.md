@@ -35,6 +35,6 @@ Shop: https://samdiya.com
 #WardrobeAssembly #KidsWardrobe #SAMDIYA
 
 ## Upload settings
-- Video: wardrobe-v4 (the 4K file when it is ready)
+- Video: wardrobe-v5 (the 4K file when it is ready)
 - Thumbnail: thumbnail.jpg
 - Subtitles: add the .hi.srt file as Hindi
