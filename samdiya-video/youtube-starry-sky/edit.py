@@ -71,7 +71,7 @@ f.append("".join(f"[v{n}]" for n in range(k)) + f"concat=n={k}[base]"); last = "
 NX = {a[0]: b[0] in SLIDE for a, b in zip(SHOTS, SHOTS[1:])}; gap = N / FPS
 for j, c in enumerate(CAPS): times.append((f"cap{j}", at[c[0]][0] + (gap - .1 if c[0] in SLIDE else .06), at[c[1]][1] - (gap - .1 if NX.get(c[1]) else .04)))  # captions stay still while the picture slides
 if "ph" not in ZOOM:
-  for j in range(len(LABELS)): times.append((f"lab{j}", lab0 + .5 + j * .6, lab1))
+  for j in range(len(LABELS)): times.append((f"lab{j}", lab0 + .5 + j * .6, lab1 - (gap if NX.get("ph") else 0)))
 if E.get("clean_whites"):  # whites.cube takes the blue or yellow tint out of the white panels, not in the listed shots
     off = "+".join(f"between(t,{at[n][0]:.2f},{at[n][1]:.2f})" for n in E["clean_whites"]["skip"]) or "0"
     f.append(f"[{last}]scale=in_color_matrix=bt709,format=gbrp,lut3d=file='{HERE / 'whites.cube'}':enable='not({off})',scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[clean]"); last = "clean"
