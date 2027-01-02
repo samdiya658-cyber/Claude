@@ -27,7 +27,7 @@ def shot(s):
         return ff(*inp, "-filter_complex", g + f";[b{len(LABELS)}]{zoom(*ZOOM[n])},format=yuv420p[v]", "-map", "[v]", "-t", d, "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     if c.startswith("photo:"):  # crop is (0, start y, end y) as share of height: a slow vertical move
         return ff("-loop", 1, "-framerate", FPS, "-t", d, "-i", RAW / c[6:], "-vf", f"crop=iw:iw*9/16:0:'ih*({y}+({w}-{y})*t/{d})',scale=1920:1080:out_color_matrix=bt709:out_range=tv,setsar=1,format=yuv420p,{LOOK.get(n, E.get('photo_look', 'null'))}" + ("" if E.get("slide_frames") else ",fade=in:d=0.3"), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
-    ff("-threads", 2, "-ss", i, "-t", o - i, "-i", RAW / f"IMG_{c}.MOV", "-an", "-vf",
+    if not ((W / f"{n}_0.mp4").exists() and "--reuse" in sys.argv): ff("-threads", 2, *(["-display_rotation", 0] if n in E.get("native", []) else []), "-ss", i, "-t", o - i, "-i", RAW / f"IMG_{c}.MOV", "-an", "-vf",
        f"setpts=(PTS-STARTPTS)/{sp_},fps={FPS},crop=iw*{w}:'min(ih,iw*{w}*9/16)':iw*{x}:ih*{y},scale={'3840:2160' if n in ZOOM else '1920:1080'}:flags=lanczos,{tm(n)}", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}_0.mp4")
     if n in E.get("plain", []) and n in LOOK: return ff("-i", f"{n}_0.mp4", "-vf", f"{LOOK[n]},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", 12, f"{n}.mp4")
     if n in E.get("plain", []): (W / f"{n}_0.mp4").replace(W / f"{n}.mp4"); return  # not stabilised: keeps the join smooth when one clip is split in two

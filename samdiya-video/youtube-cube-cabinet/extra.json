@@ -1,0 +1,526 @@
+{
+ "look": {
+  "a1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "a2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "a3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "a4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c8": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c9": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e3": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e4": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "j1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k8": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "l1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "l2": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n1": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n2": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n4": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "q1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "q2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "q3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3"
+ },
+ "photo_look": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+ "balance": {
+  "target": [
+   230,
+   196,
+   163
+  ],
+  "targets": {
+   "g1": [
+    227,
+    221,
+    217
+   ],
+   "g2": [
+    227,
+    221,
+    217
+   ],
+   "g3": [
+    227,
+    221,
+    217
+   ],
+   "g4": [
+    227,
+    221,
+    217
+   ],
+   "g5": [
+    227,
+    221,
+    217
+   ],
+   "g6": [
+    227,
+    221,
+    217
+   ],
+   "g7": [
+    227,
+    221,
+    217
+   ],
+   "h1": [
+    227,
+    221,
+    217
+   ],
+   "h2": [
+    227,
+    221,
+    217
+   ],
+   "h3": [
+    227,
+    221,
+    217
+   ],
+   "h4": [
+    227,
+    221,
+    217
+   ],
+   "h5": [
+    227,
+    221,
+    217
+   ],
+   "h6": [
+    227,
+    221,
+    217
+   ],
+   "i2": [
+    227,
+    221,
+    217
+   ],
+   "i3": [
+    227,
+    221,
+    217
+   ],
+   "i4": [
+    227,
+    221,
+    217
+   ],
+   "m5": [
+    227,
+    221,
+    217
+   ],
+   "q3": [
+    227,
+    221,
+    217
+   ],
+   "i1": [
+    227,
+    221,
+    217
+   ],
+   "q1": [
+    227,
+    221,
+    217
+   ],
+   "q2": [
+    227,
+    221,
+    217
+   ],
+   "f2": [
+    230,
+    186,
+    145
+   ],
+   "f4": [
+    230,
+    186,
+    145
+   ]
+  },
+  "patch": {
+   "a1": [
+    0.7,
+    0.78,
+    0.2,
+    0.15
+   ],
+   "a2": [
+    0.7,
+    0.78,
+    0.2,
+    0.15
+   ],
+   "a3": [
+    0.7,
+    0.78,
+    0.2,
+    0.15
+   ],
+   "a4": [
+    0.05,
+    0.86,
+    0.2,
+    0.1
+   ],
+   "c1": [
+    0.05,
+    0.8,
+    0.15,
+    0.12
+   ],
+   "c2": [
+    0.86,
+    0.6,
+    0.1,
+    0.3
+   ],
+   "c3": [
+    0.2,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "c4": [
+    0.2,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "c5": [
+    0.2,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "c6": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "c7": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "c8": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "c9": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "d1": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "d2": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "d5": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "e1": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "e2": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "e6": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "f1": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "d3": [
+    0.86,
+    0.7,
+    0.11,
+    0.2
+   ],
+   "d4": [
+    0.86,
+    0.7,
+    0.11,
+    0.2
+   ],
+   "d6": [
+    0.9,
+    0.75,
+    0.08,
+    0.2
+   ],
+   "f2": [
+    0.05,
+    0.1,
+    0.3,
+    0.15
+   ],
+   "f3": [
+    0.86,
+    0.05,
+    0.12,
+    0.2
+   ],
+   "f4": [
+    0.05,
+    0.05,
+    0.25,
+    0.15
+   ],
+   "k1": [
+    0.8,
+    0.6,
+    0.15,
+    0.3
+   ],
+   "k3": [
+    0.5,
+    0.92,
+    0.3,
+    0.07
+   ],
+   "k5": [
+    0.3,
+    0.92,
+    0.3,
+    0.07
+   ],
+   "k6": [
+    0.72,
+    0.75,
+    0.25,
+    0.2
+   ],
+   "k7": [
+    0.72,
+    0.75,
+    0.25,
+    0.2
+   ],
+   "k8": [
+    0.35,
+    0.94,
+    0.4,
+    0.05
+   ],
+   "m1": [
+    0.3,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "g1": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g2": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g3": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g4": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g5": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g6": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g7": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "h1": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h2": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h3": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h4": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h5": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h6": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i2": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i3": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i4": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "m5": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "q3": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i1": [
+    0.93,
+    0.2,
+    0.06,
+    0.5
+   ],
+   "q1": [
+    0.9,
+    0.3,
+    0.08,
+    0.4
+   ],
+   "q2": [
+    0.93,
+    0.1,
+    0.06,
+    0.35
+   ]
+  }
+ }
+}

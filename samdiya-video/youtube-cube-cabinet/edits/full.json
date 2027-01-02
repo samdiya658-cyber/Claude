@@ -1,0 +1,1977 @@
+{
+ "shots": [
+  [
+   "a1",
+   "2280",
+   0.05,
+   2.85,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "a2",
+   "2281",
+   0.1,
+   2.9,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "a3",
+   "2282",
+   0,
+   4.4,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "a4",
+   "2283",
+   0,
+   1.68,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "ph",
+   "photo:parts.png",
+   0,
+   7.5,
+   1,
+   [
+    0,
+    0,
+    0
+   ],
+   []
+  ],
+  [
+   "c1",
+   "2285",
+   0.1,
+   1.8,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c2",
+   "2287",
+   0,
+   1.42,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c3",
+   "2289",
+   0.3,
+   2.45,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c4",
+   "2290",
+   0,
+   2.0,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c5",
+   "2291",
+   0.6,
+   2.95,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c6",
+   "2293",
+   0.1,
+   2.15,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c7",
+   "2294",
+   0.1,
+   2.4,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c8",
+   "2298",
+   0,
+   1.08,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "c9",
+   "2302",
+   0.1,
+   1.75,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "d1",
+   "2304",
+   0.5,
+   2.2,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "d2",
+   "2305",
+   0.3,
+   2.0,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "d3",
+   "2306",
+   1.5,
+   3.45,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "d4",
+   "2307",
+   0.6,
+   2.85,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "d5",
+   "2309",
+   0.7,
+   2.65,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "d6",
+   "2311",
+   0,
+   1.68,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "e1",
+   "2313",
+   0,
+   2.5,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "e2",
+   "2318",
+   0,
+   1.9,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "e3",
+   "2323",
+   0,
+   1.08,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "e4",
+   "2324",
+   0,
+   1.13,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "e5",
+   "2321",
+   0,
+   1.17,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "e6",
+   "2326",
+   0,
+   1.38,
+   0.4,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "f1",
+   "2328",
+   0.1,
+   1.9,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "f2",
+   "2329",
+   0,
+   2.1,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "f3",
+   "2331",
+   0.2,
+   3.3,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "f4",
+   "2330",
+   0,
+   1.02,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "g1",
+   "2366",
+   0.2,
+   2.5,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "g2",
+   "2367",
+   0,
+   1.9,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "g3",
+   "2368",
+   0,
+   1.28,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "g4",
+   "2369",
+   0,
+   2.2,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "g5",
+   "2370",
+   0,
+   1.5,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "g6",
+   "2371",
+   0,
+   1.53,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "g7",
+   "2372",
+   0,
+   1.8,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "h1",
+   "2373",
+   0,
+   1.55,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "h2",
+   "2374",
+   0,
+   2.5,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "h3",
+   "2375",
+   0,
+   1.88,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "h4",
+   "2376",
+   0,
+   1.75,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "h5",
+   "2377",
+   0,
+   1.6,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "h6",
+   "2378",
+   0,
+   1.85,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "i1",
+   "2380",
+   0,
+   1.38,
+   0.4,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "i2",
+   "2381",
+   0,
+   3.5,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "i3",
+   "2382",
+   0,
+   1.6,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "i4",
+   "2383",
+   0,
+   3.5,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "j1",
+   "2386",
+   0,
+   3.1,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "k1",
+   "2388",
+   0.1,
+   2.1,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "k2",
+   "2389",
+   0,
+   1.38,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "k6",
+   "2396",
+   0.1,
+   1.9,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "k3",
+   "2390",
+   0.3,
+   5.0,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "k4",
+   "2391",
+   0.5,
+   3.55,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "k5",
+   "2394",
+   0.1,
+   3.3,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "k7",
+   "2397",
+   0.1,
+   2.0,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "k8",
+   "2399",
+   0.1,
+   1.8,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "l1",
+   "2400",
+   0.3,
+   2.45,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "l2",
+   "2402",
+   0.3,
+   2.85,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "m1",
+   "2404",
+   0,
+   1.35,
+   0.4,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "m2",
+   "2405",
+   0,
+   2.75,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "m3",
+   "2406",
+   0,
+   2.6,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "m4",
+   "2407",
+   0.2,
+   3.9,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "m5",
+   "2408",
+   0,
+   1.8,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "m6",
+   "2409",
+   0,
+   1.2,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "m7",
+   "2410",
+   0,
+   1.43,
+   0.5,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "n1",
+   "2423",
+   0,
+   2.45,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "n2",
+   "2425",
+   0,
+   1.5,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "n3",
+   "2426",
+   0,
+   2.5,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "n4",
+   "2428",
+   0.1,
+   2.8,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "q1",
+   "2420",
+   0,
+   3.3,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    [
+     0,
+     99
+    ]
+   ]
+  ],
+  [
+   "q2",
+   "2418",
+   0,
+   3.0,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ],
+  [
+   "q3",
+   "2417",
+   0,
+   3.6,
+   1,
+   [
+    0,
+    0,
+    1
+   ],
+   []
+  ]
+ ],
+ "captions": [
+  [
+   "a1",
+   "a2",
+   "Unbox",
+   "Cut the tape and open the box",
+   "टेप काटें और बॉक्स खोलें",
+   "right"
+  ],
+  [
+   "a3",
+   "a3",
+   "Unbox",
+   "Take out the small parts first",
+   "पहले छोटे पार्ट्स निकालें",
+   "top"
+  ],
+  [
+   "a4",
+   "a4",
+   "Unbox",
+   "Then slide out the panels",
+   "फिर पैनल बाहर निकालें",
+   "left"
+  ],
+  [
+   "c1",
+   "c1",
+   "Step 1",
+   "Lay 2 big panels side by side",
+   "2 बड़े पैनल साथ-साथ रखें",
+   "left"
+  ],
+  [
+   "c2",
+   "c5",
+   "Step 1",
+   "Push a connector onto each outer corner",
+   "हर बाहरी कोने पर एक कनेक्टर लगाएं",
+   "left"
+  ],
+  [
+   "c6",
+   "c8",
+   "Step 1",
+   "Join the panels with a connector in the middle",
+   "बीच में कनेक्टर लगाकर दोनों पैनल जोड़ें",
+   "left"
+  ],
+  [
+   "c9",
+   "c9",
+   "Step 1",
+   "Press the panels fully into the connector",
+   "पैनल को कनेक्टर में पूरा दबाएं",
+   "left"
+  ],
+  [
+   "d1",
+   "d1",
+   "Step 2",
+   "Stand 2 panels at the back",
+   "पीछे 2 पैनल खड़े करें",
+   "left"
+  ],
+  [
+   "d2",
+   "d2",
+   "Step 2",
+   "Take 3 more panels",
+   "3 और पैनल लें",
+   "left"
+  ],
+  [
+   "d3",
+   "d5",
+   "Step 2",
+   "Fit one on the left, one in the middle, one on the right",
+   "एक बाईं ओर, एक बीच में, एक दाईं ओर लगाएं",
+   "left"
+  ],
+  [
+   "d6",
+   "d6",
+   "Step 2",
+   "Push down until the gap closes",
+   "गैप बंद होने तक नीचे दबाएं",
+   "left"
+  ],
+  [
+   "e1",
+   "e2",
+   "Step 3",
+   "Push connectors onto the top corners",
+   "ऊपर के कोनों पर कनेक्टर लगाएं",
+   "left"
+  ],
+  [
+   "e3",
+   "e5",
+   "Step 3",
+   "Press by hand, then tap with the mallet",
+   "हाथ से दबाएं, फिर हथौड़ी से हल्के ठोकें",
+   "left"
+  ],
+  [
+   "e6",
+   "e6",
+   "Step 3",
+   "Check that all 6 top connectors are on",
+   "देखें कि ऊपर के सभी 6 कनेक्टर लगे हैं",
+   "left"
+  ],
+  [
+   "f1",
+   "f1",
+   "Step 4",
+   "Place 2 panels on top",
+   "ऊपर 2 पैनल रखें",
+   "left"
+  ],
+  [
+   "f2",
+   "f4",
+   "Step 4",
+   "Press every top corner into its connector",
+   "ऊपर के हर कोने को कनेक्टर में दबाएं",
+   "left"
+  ],
+  [
+   "g1",
+   "g2",
+   "Step 5",
+   "Second layer: stand 2 panels at the back",
+   "दूसरी लेयर: पीछे 2 पैनल खड़े करें",
+   "sideright"
+  ],
+  [
+   "g3",
+   "g4",
+   "Step 5",
+   "Add 3 panels: left, middle and right",
+   "3 पैनल लगाएं: बाएं, बीच में और दाएं",
+   "sideright"
+  ],
+  [
+   "g5",
+   "g5",
+   "Step 5",
+   "Push connectors onto the top corners",
+   "ऊपर के कोनों पर कनेक्टर लगाएं",
+   "sideright"
+  ],
+  [
+   "g6",
+   "g6",
+   "Step 5",
+   "Place 1 shelf on the right side only",
+   "1 शेल्फ सिर्फ दाईं ओर लगाएं",
+   "sideright"
+  ],
+  [
+   "g7",
+   "g7",
+   "Step 5",
+   "Keep the left side open for hanging clothes",
+   "कपड़े टांगने के लिए बाईं ओर खुला रखें",
+   "sideright"
+  ],
+  [
+   "h1",
+   "h2",
+   "Step 6",
+   "Third layer: stand 2 panels at the back",
+   "तीसरी लेयर: पीछे 2 पैनल खड़े करें",
+   "sideright"
+  ],
+  [
+   "h3",
+   "h4",
+   "Step 6",
+   "Add 3 panels: left, middle and right",
+   "3 पैनल लगाएं: बाएं, बीच में और दाएं",
+   "sideright"
+  ],
+  [
+   "h5",
+   "h5",
+   "Step 6",
+   "Push connectors onto the top corners",
+   "ऊपर के कोनों पर कनेक्टर लगाएं",
+   "sideright"
+  ],
+  [
+   "h6",
+   "h6",
+   "Step 6",
+   "Place 2 panels on top",
+   "ऊपर 2 पैनल रखें",
+   "sideright"
+  ],
+  [
+   "i1",
+   "i1",
+   "Step 7",
+   "Top shelf: take the small panels",
+   "ऊपरी शेल्फ: छोटे पैनल लें",
+   "right"
+  ],
+  [
+   "i2",
+   "i2",
+   "Step 7",
+   "Fit them at the back, sides and middle",
+   "इन्हें पीछे, साइड और बीच में लगाएं",
+   "sideright"
+  ],
+  [
+   "i3",
+   "i3",
+   "Step 7",
+   "Push connectors onto the top corners",
+   "ऊपर के कोनों पर कनेक्टर लगाएं",
+   "sideright"
+  ],
+  [
+   "i4",
+   "i4",
+   "Step 7",
+   "Close the top with 2 big panels",
+   "ऊपर 2 बड़े पैनल से बंद करें",
+   "sideright"
+  ],
+  [
+   "j1",
+   "j1",
+   "Step 8",
+   "Hang the rod at the top of the open left side",
+   "रॉड को बाईं खुली जगह में सबसे ऊपर लगाएं",
+   "left"
+  ],
+  [
+   "k1",
+   "k6",
+   "Step 9",
+   "Peel the stickers off slowly",
+   "स्टिकर धीरे-धीरे निकालें",
+   "right"
+  ],
+  [
+   "k3",
+   "k7",
+   "Step 9",
+   "Stick them on the 6 doors and press flat",
+   "इन्हें 6 दरवाज़ों पर चिपकाएं और दबाएं",
+   "right"
+  ],
+  [
+   "k8",
+   "k8",
+   "Step 9",
+   "Lay out all 6 doors and check the picture",
+   "सभी 6 दरवाज़े रखकर चित्र जांचें",
+   "left"
+  ],
+  [
+   "l1",
+   "l2",
+   "Step 10",
+   "Add the height chart stickers on the side",
+   "साइड पर हाइट चार्ट के स्टिकर लगाएं",
+   "left"
+  ],
+  [
+   "m1",
+   "m1",
+   "Step 11",
+   "Start with the bottom right door",
+   "नीचे के दाएं दरवाज़े से शुरू करें",
+   "left"
+  ],
+  [
+   "m2",
+   "m3",
+   "Step 11",
+   "Fit the door pins into the side connectors",
+   "दरवाज़े की पिन साइड के कनेक्टर में लगाएं",
+   "left"
+  ],
+  [
+   "m4",
+   "m4",
+   "Step 11",
+   "Check that the door opens and closes",
+   "देखें कि दरवाज़ा खुलता और बंद होता है",
+   "left"
+  ],
+  [
+   "m5",
+   "m5",
+   "Step 11",
+   "Fit all 3 doors on the right",
+   "दाईं ओर के तीनों दरवाज़े लगाएं",
+   "sideright"
+  ],
+  [
+   "m6",
+   "m7",
+   "Step 11",
+   "Fit the 3 left doors the same way",
+   "बाईं ओर के 3 दरवाज़े भी इसी तरह लगाएं",
+   "right"
+  ],
+  [
+   "n1",
+   "n2",
+   "Step 12",
+   "Clip the door catches onto the middle connectors",
+   "बीच के कनेक्टर पर डोर कैच लगाएं",
+   "left"
+  ],
+  [
+   "n3",
+   "n4",
+   "Step 12",
+   "Close each door until the catch holds it",
+   "हर दरवाज़ा तब तक बंद करें जब तक कैच पकड़ न ले",
+   "right"
+  ],
+  [
+   "q3",
+   "q3",
+   "Done",
+   "Your cabinet is ready",
+   "आपका कैबिनेट तैयार है",
+   "sideright"
+  ]
+ ],
+ "labels": [
+  [
+   "Sticker sheets",
+   320,
+   400
+  ],
+  [
+   "Big panels",
+   865,
+   500
+  ],
+  [
+   "Small panels",
+   1540,
+   320
+  ],
+  [
+   "6 doors",
+   1500,
+   860
+  ],
+  [
+   "Connectors",
+   700,
+   720
+  ],
+  [
+   "Mallet",
+   985,
+   585
+  ],
+  [
+   "Door catches",
+   1085,
+   690
+  ],
+  [
+   "Hanging rod",
+   800,
+   1010
+  ]
+ ],
+ "end_seconds": 3.5,
+ "plain": [
+  "a1",
+  "a2",
+  "a3",
+  "a4",
+  "ph",
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5",
+  "c6",
+  "c7",
+  "c8",
+  "c9",
+  "d1",
+  "d2",
+  "d3",
+  "d4",
+  "d5",
+  "d6",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "f1",
+  "f2",
+  "f3",
+  "f4",
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5",
+  "g6",
+  "g7",
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "h5",
+  "h6",
+  "i1",
+  "i2",
+  "i3",
+  "i4",
+  "j1",
+  "k1",
+  "k2",
+  "k6",
+  "k3",
+  "k4",
+  "k5",
+  "k7",
+  "k8",
+  "l1",
+  "l2",
+  "m1",
+  "m2",
+  "m3",
+  "m4",
+  "m5",
+  "m6",
+  "m7",
+  "n1",
+  "n2",
+  "n3",
+  "n4",
+  "q1",
+  "q2",
+  "q3"
+ ],
+ "slide_frames": 18,
+ "slide_on": "step",
+ "slides": [
+  "ph"
+ ],
+ "native": [
+  "k4"
+ ],
+ "photo_look": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+ "look": {
+  "a1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "a2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "a3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "a4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c8": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "c9": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "d6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e3": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e4": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "e6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "f4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "g7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "h6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "i4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "j1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "k8": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "l1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "l2": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m4": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m5": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m6": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "m7": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n1": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n2": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "n4": "scale=in_color_matrix=bt709,format=gbrp,colorchannelmixer=rr=0.97:gg=1.02:bb=0.97,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "q1": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "q2": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3",
+  "q3": "scale=in_color_matrix=bt709,format=gbrp,huesaturation=colors=g+c:saturation=-0.3,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,unsharp=3:3:0.3"
+ },
+ "balance": {
+  "target": [
+   230,
+   196,
+   163
+  ],
+  "targets": {
+   "g1": [
+    227,
+    221,
+    217
+   ],
+   "g2": [
+    227,
+    221,
+    217
+   ],
+   "g3": [
+    227,
+    221,
+    217
+   ],
+   "g4": [
+    227,
+    221,
+    217
+   ],
+   "g5": [
+    227,
+    221,
+    217
+   ],
+   "g6": [
+    227,
+    221,
+    217
+   ],
+   "g7": [
+    227,
+    221,
+    217
+   ],
+   "h1": [
+    227,
+    221,
+    217
+   ],
+   "h2": [
+    227,
+    221,
+    217
+   ],
+   "h3": [
+    227,
+    221,
+    217
+   ],
+   "h4": [
+    227,
+    221,
+    217
+   ],
+   "h5": [
+    227,
+    221,
+    217
+   ],
+   "h6": [
+    227,
+    221,
+    217
+   ],
+   "i2": [
+    227,
+    221,
+    217
+   ],
+   "i3": [
+    227,
+    221,
+    217
+   ],
+   "i4": [
+    227,
+    221,
+    217
+   ],
+   "m5": [
+    227,
+    221,
+    217
+   ],
+   "q3": [
+    227,
+    221,
+    217
+   ],
+   "i1": [
+    227,
+    221,
+    217
+   ],
+   "q1": [
+    227,
+    221,
+    217
+   ],
+   "q2": [
+    227,
+    221,
+    217
+   ],
+   "f2": [
+    230,
+    186,
+    145
+   ],
+   "f4": [
+    230,
+    186,
+    145
+   ]
+  },
+  "patch": {
+   "a1": [
+    0.7,
+    0.78,
+    0.2,
+    0.15
+   ],
+   "a2": [
+    0.7,
+    0.78,
+    0.2,
+    0.15
+   ],
+   "a3": [
+    0.7,
+    0.78,
+    0.2,
+    0.15
+   ],
+   "a4": [
+    0.05,
+    0.86,
+    0.2,
+    0.1
+   ],
+   "c1": [
+    0.05,
+    0.8,
+    0.15,
+    0.12
+   ],
+   "c2": [
+    0.86,
+    0.6,
+    0.1,
+    0.3
+   ],
+   "c3": [
+    0.2,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "c4": [
+    0.2,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "c5": [
+    0.2,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "c6": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "c7": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "c8": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "c9": [
+    0.2,
+    0.88,
+    0.5,
+    0.1
+   ],
+   "d1": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "d2": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "d5": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "e1": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "e2": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "e6": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "f1": [
+    0.02,
+    0.62,
+    0.11,
+    0.3
+   ],
+   "d3": [
+    0.86,
+    0.7,
+    0.11,
+    0.2
+   ],
+   "d4": [
+    0.86,
+    0.7,
+    0.11,
+    0.2
+   ],
+   "d6": [
+    0.9,
+    0.75,
+    0.08,
+    0.2
+   ],
+   "f2": [
+    0.05,
+    0.1,
+    0.3,
+    0.15
+   ],
+   "f3": [
+    0.86,
+    0.05,
+    0.12,
+    0.2
+   ],
+   "f4": [
+    0.05,
+    0.05,
+    0.25,
+    0.15
+   ],
+   "k1": [
+    0.8,
+    0.6,
+    0.15,
+    0.3
+   ],
+   "k3": [
+    0.5,
+    0.92,
+    0.3,
+    0.07
+   ],
+   "k5": [
+    0.3,
+    0.92,
+    0.3,
+    0.07
+   ],
+   "k6": [
+    0.72,
+    0.75,
+    0.25,
+    0.2
+   ],
+   "k7": [
+    0.72,
+    0.75,
+    0.25,
+    0.2
+   ],
+   "k8": [
+    0.35,
+    0.94,
+    0.4,
+    0.05
+   ],
+   "m1": [
+    0.3,
+    0.87,
+    0.4,
+    0.1
+   ],
+   "g1": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g2": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g3": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g4": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g5": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g6": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "g7": [
+    0.83,
+    0.15,
+    0.12,
+    0.25
+   ],
+   "h1": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h2": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h3": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h4": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h5": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "h6": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i2": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i3": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i4": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "m5": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "q3": [
+    0.74,
+    0.2,
+    0.1,
+    0.35
+   ],
+   "i1": [
+    0.93,
+    0.2,
+    0.06,
+    0.5
+   ],
+   "q1": [
+    0.9,
+    0.3,
+    0.08,
+    0.4
+   ],
+   "q2": [
+    0.93,
+    0.1,
+    0.06,
+    0.35
+   ]
+  }
+ }
+}
